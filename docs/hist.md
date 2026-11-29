@@ -4,7 +4,7 @@
 
 #### **Created**
 
-- 2026-11-28 22:28&nbsp;&nbsp; [程序性能优化 RoadMap](/0077_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
+- 2026-11-28 22:28&nbsp;&nbsp; [[程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)](/0077_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-25 23:55&nbsp;&nbsp; [KernelFoundry](/0076_papers_KernelFoundry)&nbsp;&nbsp; :bookmark:papers :bookmark:KernelFoundry
 - 2026-10-16 16:35&nbsp;&nbsp; [Mem Bandwidth](/0075_Mem_Bandwidth)&nbsp;&nbsp; :bookmark:Mem :bookmark:Bandwidth
 - 2026-10-16 16:35&nbsp;&nbsp; [Mem Allocator](/0074_Mem_Allocator)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator
@@ -81,7 +81,7 @@
 
 #### **Updated**
 
-- 2026-11-29 23:45&nbsp;&nbsp; [程序性能优化 RoadMap](/0077_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
+- 2026-11-30 00:06&nbsp;&nbsp; [[程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)](/0077_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-25 23:55&nbsp;&nbsp; [KernelFoundry](/0076_papers_KernelFoundry)&nbsp;&nbsp; :bookmark:papers :bookmark:KernelFoundry
 - 2026-10-16 16:43&nbsp;&nbsp; [Mem Allocator](/0074_Mem_Allocator)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator
 - 2026-10-16 16:42&nbsp;&nbsp; [Mem TLB](/0073_Mem_TLB)&nbsp;&nbsp; :bookmark:Mem :bookmark:TLB
