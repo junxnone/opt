@@ -2,12 +2,12 @@
 Title | RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:16Z`
-Updated @| `2026-11-29T15:45:36Z`
+Updated @| `2026-11-29T16:06:20Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/opt/issues/77)
 
 ---
-# 程序性能优化 RoadMap
+# [程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)
 
 > 硬件原理（微架构、缓存与内存、SIMD、GPU、功耗与散热、基准与选型）见 [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap) 与 [硬件阅读路径](https://junxnone.github.io/xwiki/#/0453_Hardware_Paths)；本 RoadMap 中带链接的硬件相关条目指向该系列文章。
 
@@ -376,5 +376,6 @@ Edit @| [here](https://github.com/junxnone/opt/issues/77)
   - [x] [Batch 与吞吐](https://junxnone.github.io/xwiki/#/0449_Hardware_Perf_LLMBench)
   - [ ] OpenVINO 优化
   - [x] [KV Cache 优化](https://junxnone.github.io/xwiki/#/0449_Hardware_Perf_LLMBench)
+
 
 
