@@ -3,7 +3,7 @@
 | Title     | RoadMap                                           |
 | --------- | ------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:16Z`                            |
-| Updated @ | `2026-11-29T15:44:23Z`                            |
+| Updated @ | `2026-11-29T15:45:36Z`                            |
 | Labels    | \`\`                                              |
 | Edit @    | [here](https://github.com/junxnone/opt/issues/77) |
 
@@ -225,10 +225,8 @@
       - [x] [Intel
         MLC](https://junxnone.github.io/xwiki/#/0448_Hardware_Perf_Suites)
       - [ ] Non-temporal Store
-      - [x]
-        [HBM](https://junxnone.github.io/xwiki/#/0376_Hardware_Memory_HBM)
-        与
-        [CXL](https://junxnone.github.io/xwiki/#/0422_Hardware_Memory_CXL)
+      - [x] [HBM 与
+        CXL](https://junxnone.github.io/xwiki/#/0376_Hardware_Memory_HBM)
   - 内存分配
       - [x] [内存分配器](/0074_Mem_Allocator)
       - [ ] jemalloc 与 tcmalloc
