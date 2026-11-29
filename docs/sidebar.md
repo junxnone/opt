@@ -1,6 +1,76 @@
-- OPT
-- PARA
-- Mem
-- Tools
-
-
+mode: tree
+- @0077  # 程序性能优化 RoadMap
+- @0003  # 性能优化
+  - @0047  # TMA
+- @0004  # 性能优化工具
+  - @0005  # Linux 程序性能分析工具
+  - @0006  # Intel Vtune
+    - @0054  # Vtune Linux
+      - @0055  # Vtune on Remote Linux
+    - @0050  # Vtune Windows
+    - @0007  # Vtune CommandLine Mode
+    - @0062  # Vtune Analysis Type
+      - @0051  # Vtune Performance Snapshot
+      - @0057  # Vtune Hotspots
+      - @0058  # Vtune Microarchitecture
+      - @0059  # Vtune Memory Access
+      - @0060  # Vtune Memory Consumption
+      - @0065  # Vtune Threading
+      - @0067  # Vtune Input and Output
+      - @0066  # Vtune HPC Performance Characterization
+      - @0070  # Vtune System Overview
+      - @0069  # Vtune GPU Hotspots
+      - @0068  # Vtune XPU Offload Analysis
+      - @0061  # Vtune Anomaly Detection
+    - @0056  # Vtune Metrics
+    - @0053  # Hardware Event-based Sampling Collection
+    - @0052  # User-Mode Sampling and Tracing Colllection
+    - @0010  # Vtune ITTJIT APIs
+    - @0071  # Tools Vtune Pipeline
+    - @0009  # Intel Vtune iGPU Analysis
+    - @0064  # Debug pytorch with vtune
+  - @0008  # Intel Advisor
+- @0049  # Loop Optimization
+  - @0063  # 循环合并
+- @0037  # 内存优化
+  - @0036  # Memory Cacheline
+  - @0075  # Mem Bandwidth
+  - @0072  # Mem NUMA
+  - @0073  # Mem TLB
+  - @0074  # Mem Allocator
+- @0023  # 并行计算
+  - @0012  # 并行计算理论
+  - @0014  # Parallel Patterns
+  - @0013  # SIMD
+  - @0032  # OpenMP
+    - @0020  # OpenMP Directives
+    - @0021  # OpenMP 变量
+    - @0019  # OpenMP Task
+    - @0025  # OpenMP SIMD
+    - @0024  # OpenMP Offload
+    - @0027  # OpenMP 绑核
+    - @0028  # OpenMP API
+    - @0022  # OpenMP UseCase
+  - @0035  # OpenMPI
+  - @0033  # OpenCL
+    - @0034  # OpenCL Install
+  - @0018  # NDRange
+  - @0031  # SYCL
+    - @0029  # SYCL Concepts
+    - @0030  # SYCL SPIR
+    - @0011  # ESIMD
+    - @0017  # SYCL Projects
+  - @0026  # DPC++
+    - @0015  # 架构及相关概念
+    - @0016  # DPCPP Debug
+- @0046  # GPU 性能优化
+- @0044  # 性能优化库
+  - @0038  # IPP Intel Integrated Performance Primitives
+  - @0039  # OneAPI
+    - @0041  # IntelMKL
+    - @0043  # Intel OneAPI oneDPL
+    - @0042  # Level Zero
+    - @0040  # OneAPI iGPU
+  - @0045  # Highway
+- 论文 Papers
+  - @0076  # KernelFoundry
