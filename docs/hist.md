@@ -4,6 +4,21 @@
 
 #### **Created**
 
+- 2026-11-30 18:16&nbsp;&nbsp; [Mem Locality](/0110_Mem_Locality)&nbsp;&nbsp; :bookmark:Mem :bookmark:Locality
+- 2026-11-30 18:16&nbsp;&nbsp; [Advisor Offload Modeling](/0109_Tools_Advisor_Offload)&nbsp;&nbsp; :bookmark:Tools :bookmark:Advisor :bookmark:Offload
+- 2026-11-30 18:16&nbsp;&nbsp; [Advisor Vectorization 分析](/0108_Tools_Advisor_Vectorization)&nbsp;&nbsp; :bookmark:Tools :bookmark:Advisor :bookmark:Vectorization
+- 2026-11-30 18:16&nbsp;&nbsp; [Advisor Roofline 分析](/0107_Tools_Advisor_Roofline)&nbsp;&nbsp; :bookmark:Tools :bookmark:Advisor :bookmark:Roofline
+- 2026-11-30 18:15&nbsp;&nbsp; [VTune 结果对比 Compare](/0106_Tools_Vtune_Compare)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vtune :bookmark:Compare
+- 2026-11-30 18:15&nbsp;&nbsp; [符号与源码关联](/0105_Tools_Vtune_Source)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vtune :bookmark:Source
+- 2026-11-30 18:15&nbsp;&nbsp; [toplev 与 perf stat --topdown](/0104_OPT_TMA_Toplev)&nbsp;&nbsp; :bookmark:OPT :bookmark:TMA :bookmark:Toplev
+- 2026-11-30 18:15&nbsp;&nbsp; [eBPF 与 bpftrace](/0103_Tools_Linux_eBPF)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:eBPF
+- 2026-11-30 18:15&nbsp;&nbsp; [valgrind cachegrind](/0102_Tools_Valgrind)&nbsp;&nbsp; :bookmark:Tools :bookmark:Valgrind
+- 2026-11-30 18:15&nbsp;&nbsp; [gprof](/0101_Tools_Gprof)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gprof
+- 2026-11-30 18:15&nbsp;&nbsp; [off-CPU 分析](/0100_Tools_Linux_OffCPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:OffCPU
+- 2026-11-30 18:15&nbsp;&nbsp; [火焰图](/0099_Tools_Linux_FlameGraph)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:FlameGraph
+- 2026-11-30 18:15&nbsp;&nbsp; [strace](/0098_Tools_Linux_Strace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:Strace
+- 2026-11-30 18:15&nbsp;&nbsp; [vmstat mpstat pidstat](/0097_Tools_Linux_Vmstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:Vmstat
+- 2026-11-30 18:15&nbsp;&nbsp; [top 与 htop](/0096_Tools_Linux_Top)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:Top
 - 2026-11-30 18:09&nbsp;&nbsp; [Microbenchmark 陷阱](/0095_OPT_Bench_Pitfalls)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:Pitfalls
 - 2026-11-30 18:09&nbsp;&nbsp; [Google Benchmark](/0094_OPT_Bench_GoogleBenchmark)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:GoogleBenchmark
 - 2026-11-30 18:09&nbsp;&nbsp; [方差与统计显著性](/0093_OPT_Bench_Statistics)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:Statistics
@@ -99,6 +114,21 @@
 
 #### **Updated**
 
+- 2026-11-30 18:16&nbsp;&nbsp; [Mem Locality](/0110_Mem_Locality)&nbsp;&nbsp; :bookmark:Mem :bookmark:Locality
+- 2026-11-30 18:16&nbsp;&nbsp; [Advisor Offload Modeling](/0109_Tools_Advisor_Offload)&nbsp;&nbsp; :bookmark:Tools :bookmark:Advisor :bookmark:Offload
+- 2026-11-30 18:16&nbsp;&nbsp; [Advisor Vectorization 分析](/0108_Tools_Advisor_Vectorization)&nbsp;&nbsp; :bookmark:Tools :bookmark:Advisor :bookmark:Vectorization
+- 2026-11-30 18:16&nbsp;&nbsp; [Advisor Roofline 分析](/0107_Tools_Advisor_Roofline)&nbsp;&nbsp; :bookmark:Tools :bookmark:Advisor :bookmark:Roofline
+- 2026-11-30 18:15&nbsp;&nbsp; [VTune 结果对比 Compare](/0106_Tools_Vtune_Compare)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vtune :bookmark:Compare
+- 2026-11-30 18:15&nbsp;&nbsp; [符号与源码关联](/0105_Tools_Vtune_Source)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vtune :bookmark:Source
+- 2026-11-30 18:15&nbsp;&nbsp; [toplev 与 perf stat --topdown](/0104_OPT_TMA_Toplev)&nbsp;&nbsp; :bookmark:OPT :bookmark:TMA :bookmark:Toplev
+- 2026-11-30 18:15&nbsp;&nbsp; [eBPF 与 bpftrace](/0103_Tools_Linux_eBPF)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:eBPF
+- 2026-11-30 18:15&nbsp;&nbsp; [valgrind cachegrind](/0102_Tools_Valgrind)&nbsp;&nbsp; :bookmark:Tools :bookmark:Valgrind
+- 2026-11-30 18:15&nbsp;&nbsp; [gprof](/0101_Tools_Gprof)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gprof
+- 2026-11-30 18:15&nbsp;&nbsp; [off-CPU 分析](/0100_Tools_Linux_OffCPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:OffCPU
+- 2026-11-30 18:15&nbsp;&nbsp; [火焰图](/0099_Tools_Linux_FlameGraph)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:FlameGraph
+- 2026-11-30 18:15&nbsp;&nbsp; [strace](/0098_Tools_Linux_Strace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:Strace
+- 2026-11-30 18:15&nbsp;&nbsp; [vmstat mpstat pidstat](/0097_Tools_Linux_Vmstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:Vmstat
+- 2026-11-30 18:15&nbsp;&nbsp; [top 与 htop](/0096_Tools_Linux_Top)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:Top
 - 2026-11-30 18:09&nbsp;&nbsp; [Microbenchmark 陷阱](/0095_OPT_Bench_Pitfalls)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:Pitfalls
 - 2026-11-30 18:09&nbsp;&nbsp; [Google Benchmark](/0094_OPT_Bench_GoogleBenchmark)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:GoogleBenchmark
 - 2026-11-30 18:09&nbsp;&nbsp; [方差与统计显著性](/0093_OPT_Bench_Statistics)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:Statistics

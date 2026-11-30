@@ -4,6 +4,7 @@
     - [Bad Speculation](/0091_OPT_TMA_BadSpeculation)
     - [Front-End Bound](/0090_OPT_TMA_FrontEnd)
     - [I/O 与同步等待](/0092_OPT_TMA_IOWait)
+    - [toplev 与 perf stat --topdown](/0104_OPT_TMA_Toplev)
   - Bench
     - [Google Benchmark](/0094_OPT_Bench_GoogleBenchmark)
     - [Microbenchmark 陷阱](/0095_OPT_Bench_Pitfalls)
@@ -25,6 +26,12 @@
     - [Work 与 Span](/0089_OPT_Model_WorkSpan)
 - [性能优化工具](/0004_Tools)
   - [Linux 程序性能分析工具](/0005_Tools_Linux)
+    - [火焰图](/0099_Tools_Linux_FlameGraph)
+    - [off-CPU 分析](/0100_Tools_Linux_OffCPU)
+    - [strace](/0098_Tools_Linux_Strace)
+    - [top 与 htop](/0096_Tools_Linux_Top)
+    - [vmstat mpstat pidstat](/0097_Tools_Linux_Vmstat)
+    - [eBPF 与 bpftrace](/0103_Tools_Linux_eBPF)
   - [Intel Vtune](/0006_Tools_Vtune)
     - [Vtune Linux](/0054_Tools_Vtune_Linux)
       - [Vtune on Remote Linux](/0055_Tools_Vtune_Linux_Remote)
@@ -50,7 +57,14 @@
     - [Tools Vtune Pipeline](/0071_Tools_Vtune_Pipeline)
     - [Intel Vtune iGPU Analysis](/0009_Tools_Vtune_iGPU)
     - [Debug pytorch with vtune](/0064_Tools_Vtune_pytorch)
+    - [VTune 结果对比 Compare](/0106_Tools_Vtune_Compare)
+    - [符号与源码关联](/0105_Tools_Vtune_Source)
   - [Intel Advisor](/0008_Tools_Advisor)
+    - [Advisor Offload Modeling](/0109_Tools_Advisor_Offload)
+    - [Advisor Roofline 分析](/0107_Tools_Advisor_Roofline)
+    - [Advisor Vectorization 分析](/0108_Tools_Advisor_Vectorization)
+  - [gprof](/0101_Tools_Gprof)
+  - [valgrind cachegrind](/0102_Tools_Valgrind)
 - [Loop Optimization](/0049_Loop)
   - [循环合并](/0063_Loop_Fusion)
 - [内存优化](/0037_Mem)
@@ -59,6 +73,7 @@
   - [Mem NUMA](/0072_Mem_NUMA)
   - [Mem TLB](/0073_Mem_TLB)
   - [Mem Allocator](/0074_Mem_Allocator)
+  - [Mem Locality](/0110_Mem_Locality)
 - [并行计算](/0023_PARA)
   - [并行计算理论](/0012_PARA_Theory)
   - [Parallel Patterns](/0014_PARA_Patterns)
@@ -98,4 +113,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1810171130</sub></kbd>
+<kbd><sub>@1816371130</sub></kbd>

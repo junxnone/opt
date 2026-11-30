@@ -289,6 +289,33 @@
       "childLinks": []
     },
     {
+      "id": "opt Tools Gprof",
+      "group": 2,
+      "title": "gprof",
+      "url": "https://junxnone.github.io/opt/#/0101_Tools_Gprof",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Valgrind",
+      "group": 2,
+      "title": "valgrind cachegrind",
+      "url": "https://junxnone.github.io/opt/#/0102_Tools_Valgrind",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Mem Locality",
+      "group": 2,
+      "title": "Mem Locality",
+      "url": "https://junxnone.github.io/opt/#/0110_Mem_Locality",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "opt Tools Vtune CommandLine",
       "group": 3,
       "title": "Vtune CommandLine Mode",
@@ -721,6 +748,114 @@
       "childLinks": []
     },
     {
+      "id": "opt Tools Linux Top",
+      "group": 3,
+      "title": "top 与 htop",
+      "url": "https://junxnone.github.io/opt/#/0096_Tools_Linux_Top",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Linux Vmstat",
+      "group": 3,
+      "title": "vmstat mpstat pidstat",
+      "url": "https://junxnone.github.io/opt/#/0097_Tools_Linux_Vmstat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Linux Strace",
+      "group": 3,
+      "title": "strace",
+      "url": "https://junxnone.github.io/opt/#/0098_Tools_Linux_Strace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Linux FlameGraph",
+      "group": 3,
+      "title": "火焰图",
+      "url": "https://junxnone.github.io/opt/#/0099_Tools_Linux_FlameGraph",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Linux OffCPU",
+      "group": 3,
+      "title": "off-CPU 分析",
+      "url": "https://junxnone.github.io/opt/#/0100_Tools_Linux_OffCPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Linux eBPF",
+      "group": 3,
+      "title": "eBPF 与 bpftrace",
+      "url": "https://junxnone.github.io/opt/#/0103_Tools_Linux_eBPF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT TMA Toplev",
+      "group": 3,
+      "title": "toplev 与 perf stat --topdown",
+      "url": "https://junxnone.github.io/opt/#/0104_OPT_TMA_Toplev",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Vtune Source",
+      "group": 3,
+      "title": "符号与源码关联",
+      "url": "https://junxnone.github.io/opt/#/0105_Tools_Vtune_Source",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Vtune Compare",
+      "group": 3,
+      "title": "VTune 结果对比 Compare",
+      "url": "https://junxnone.github.io/opt/#/0106_Tools_Vtune_Compare",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Advisor Roofline",
+      "group": 3,
+      "title": "Advisor Roofline 分析",
+      "url": "https://junxnone.github.io/opt/#/0107_Tools_Advisor_Roofline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Advisor Vectorization",
+      "group": 3,
+      "title": "Advisor Vectorization 分析",
+      "url": "https://junxnone.github.io/opt/#/0108_Tools_Advisor_Vectorization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Advisor Offload",
+      "group": 3,
+      "title": "Advisor Offload Modeling",
+      "url": "https://junxnone.github.io/opt/#/0109_Tools_Advisor_Offload",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "opt Tools Vtune AT PS",
       "group": 4,
       "title": "Vtune Performance Snapshot",
@@ -924,6 +1059,20 @@
       "expand": true
     },
     {
+      "source": "opt Tools",
+      "target": "opt Tools Gprof",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools",
+      "target": "opt Tools Valgrind",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "opt PARA",
       "target": "opt PARA Theory",
       "value": 2,
@@ -1022,6 +1171,13 @@
       "expand": true
     },
     {
+      "source": "opt Mem",
+      "target": "opt Mem Locality",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "opt LIB",
       "target": "opt LIB IPP",
       "value": 2,
@@ -1046,6 +1202,48 @@
       "source": "opt Loop",
       "target": "opt Loop Fusion",
       "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Linux",
+      "target": "opt Tools Linux Top",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Linux",
+      "target": "opt Tools Linux Vmstat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Linux",
+      "target": "opt Tools Linux Strace",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Linux",
+      "target": "opt Tools Linux FlameGraph",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Linux",
+      "target": "opt Tools Linux OffCPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Linux",
+      "target": "opt Tools Linux eBPF",
+      "value": 3,
       "visible": true,
       "expand": true
     },
@@ -1122,6 +1320,41 @@
     {
       "source": "opt Tools Vtune",
       "target": "opt Tools Vtune Pipeline",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Vtune",
+      "target": "opt Tools Vtune Source",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Vtune",
+      "target": "opt Tools Vtune Compare",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Advisor",
+      "target": "opt Tools Advisor Roofline",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Advisor",
+      "target": "opt Tools Advisor Vectorization",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Advisor",
+      "target": "opt Tools Advisor Offload",
       "value": 3,
       "visible": true,
       "expand": true
@@ -1276,6 +1509,13 @@
     {
       "source": "opt OPT TMA",
       "target": "opt OPT TMA IOWait",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt OPT TMA",
+      "target": "opt OPT TMA Toplev",
       "value": 3,
       "visible": true,
       "expand": true
