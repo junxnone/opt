@@ -2,7 +2,7 @@
 Title | PARA Sync LoadBalance
 -- | --
 Created @ | `2026-11-30T10:40:03Z`
-Updated @| `2026-11-30T10:40:03Z`
+Updated @| `2026-11-30T10:52:36Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/opt/issues/160)
 
@@ -139,4 +139,8 @@ $$
 
 ## Reference
 
+
+
+- [OpenMP Specification: schedule clause](https://www.openmp.org/specifications/)
+- [oneTBB 文档](https://oneapi-src.github.io/oneTBB/)
 

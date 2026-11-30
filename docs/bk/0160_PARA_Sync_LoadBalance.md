@@ -3,7 +3,7 @@
 | Title     | PARA Sync LoadBalance                              |
 | --------- | -------------------------------------------------- |
 | Created @ | `2026-11-30T10:40:03Z`                             |
-| Updated @ | `2026-11-30T10:40:03Z`                             |
+| Updated @ | `2026-11-30T10:52:36Z`                             |
 | Labels    | \`\`                                               |
 | Edit @    | [here](https://github.com/junxnone/opt/issues/160) |
 
@@ -145,3 +145,7 @@ $$ \\text{Imbalance} = \\frac{\\max\_i t\_i}{\\bar t} - 1,\\qquad E =
   - 解决：**细粒度任务、动态调度/工作窃取、按代价静态划分、分布式重划分、异构加权、减少屏障、拆分长尾任务**，并平衡调度开销与局部性。
 
 ## Reference
+
+  - [OpenMP Specification: schedule
+    clause](https://www.openmp.org/specifications/)
+  - [oneTBB 文档](https://oneapi-src.github.io/oneTBB/)
