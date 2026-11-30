@@ -2,12 +2,14 @@
 Title | RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:16Z`
-Updated @| `2026-11-30T10:52:23Z`
+Updated @| `2026-11-30T15:15:05Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/opt/issues/77)
 
 ---
 # [程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)
+
+> 视觉算法（OpenCV）的性能优化实践见 [CV RoadMap](https://junxnone.github.io/aiwiki/#/0857_CV_RoadMap) 与 [OpenCV 优化](/0165_LIB_OpenCV)。
 
 > 硬件原理（微架构、缓存与内存、SIMD、GPU、功耗与散热、基准与选型）见 [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap) 与 [硬件阅读路径](https://junxnone.github.io/xwiki/#/0453_Hardware_Paths)；本 RoadMap 中带链接的硬件相关条目指向该系列文章。
 
@@ -376,6 +378,7 @@ Edit @| [here](https://github.com/junxnone/opt/issues/77)
   - [x] [Batch 与吞吐](https://junxnone.github.io/xwiki/#/0449_Hardware_Perf_LLMBench)
   - [x] [OpenVINO 优化](/0185_AI_OpenVINO_Optimize)
   - [x] [KV Cache 优化](https://junxnone.github.io/xwiki/#/0449_Hardware_Perf_LLMBench)
+
 
 
 

@@ -3,13 +3,17 @@
 | Title     | RoadMap                                           |
 | --------- | ------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:16Z`                            |
-| Updated @ | `2026-11-30T10:52:23Z`                            |
+| Updated @ | `2026-11-30T15:15:05Z`                            |
 | Labels    | \`\`                                              |
 | Edit @    | [here](https://github.com/junxnone/opt/issues/77) |
 
 -----
 
 # [程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)
+
+> 视觉算法（OpenCV）的性能优化实践见 [CV
+> RoadMap](https://junxnone.github.io/aiwiki/#/0857_CV_RoadMap) 与
+> [OpenCV 优化](/0165_LIB_OpenCV)。
 
 > 硬件原理（微架构、缓存与内存、SIMD、GPU、功耗与散热、基准与选型）见 [硬件
 > RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap) 与
