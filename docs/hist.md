@@ -189,6 +189,8 @@
 
 #### **Updated**
 
+- 2026-11-30 18:52&nbsp;&nbsp; [负载均衡](/0160_PARA_Sync_LoadBalance)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LoadBalance
+- 2026-11-30 18:52&nbsp;&nbsp; [[程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)](/0077_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-30 18:51&nbsp;&nbsp; [OpenVINO 优化](/0185_AI_OpenVINO_Optimize)&nbsp;&nbsp; :bookmark:AI :bookmark:OpenVINO :bookmark:Optimize
 - 2026-11-30 18:51&nbsp;&nbsp; [内存复用](/0184_AI_MemoryReuse)&nbsp;&nbsp; :bookmark:AI :bookmark:MemoryReuse
 - 2026-11-30 18:51&nbsp;&nbsp; [算子融合](/0183_AI_OperatorFusion)&nbsp;&nbsp; :bookmark:AI :bookmark:OperatorFusion
@@ -214,7 +216,6 @@
 - 2026-11-30 18:43&nbsp;&nbsp; [OpenBLAS](/0163_LIB_OpenBLAS)&nbsp;&nbsp; :bookmark:LIB :bookmark:OpenBLAS
 - 2026-11-30 18:40&nbsp;&nbsp; [MPI + OpenMP 混合](/0162_PARA_OpenMPI_Hybrid)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMPI :bookmark:Hybrid
 - 2026-11-30 18:40&nbsp;&nbsp; [点对点通信](/0161_PARA_OpenMPI_PointToPoint)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMPI :bookmark:PointToPoint
-- 2026-11-30 18:40&nbsp;&nbsp; [负载均衡](/0160_PARA_Sync_LoadBalance)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LoadBalance
 - 2026-11-30 18:40&nbsp;&nbsp; [无锁数据结构](/0159_PARA_Sync_LockFree)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LockFree
 - 2026-11-30 18:39&nbsp;&nbsp; [锁竞争](/0158_PARA_Sync_LockContention)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LockContention
 - 2026-11-30 18:39&nbsp;&nbsp; [Work Stealing](/0157_PARA_TBB_WorkStealing)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:WorkStealing
@@ -297,7 +298,6 @@
 - 2026-11-30 18:08&nbsp;&nbsp; [编译优化选项 -O 与 -march](/0080_OPT_Compiler_Flags)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:Flags
 - 2026-11-30 18:08&nbsp;&nbsp; [Scalability](/0079_OPT_Method_Scalability)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:Scalability
 - 2026-11-30 18:08&nbsp;&nbsp; [Latency 与 Throughput](/0078_OPT_Method_LatencyThroughput)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:LatencyThroughput
-- 2026-11-30 00:06&nbsp;&nbsp; [[程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)](/0077_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-25 23:55&nbsp;&nbsp; [KernelFoundry](/0076_papers_KernelFoundry)&nbsp;&nbsp; :bookmark:papers :bookmark:KernelFoundry
 - 2026-10-16 16:43&nbsp;&nbsp; [Mem Allocator](/0074_Mem_Allocator)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator
 - 2026-10-16 16:42&nbsp;&nbsp; [Mem TLB](/0073_Mem_TLB)&nbsp;&nbsp; :bookmark:Mem :bookmark:TLB
