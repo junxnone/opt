@@ -14,11 +14,17 @@
     - [likely 与 unlikely](/0121_OPT_Branch_LikelyUnlikely)
     - [查表替代分支](/0122_OPT_Branch_LookupTable)
     - [分支预测失败代价](/0119_OPT_Branch_Misprediction)
+  - Case
+    - [卷积优化](/0138_OPT_Case_Convolution)
+    - [Stencil 优化](/0139_OPT_Case_Stencil)
   - Compiler
     - [编译优化选项 -O 与 -march](/0080_OPT_Compiler_Flags)
     - [内联 inline](/0081_OPT_Compiler_Inline)
     - [LTO 链接时优化](/0083_OPT_Compiler_LTO)
     - [PGO 配置文件引导优化](/0082_OPT_Compiler_PGO)
+  - Math
+    - [减少除法与超越函数](/0137_OPT_Math_DivisionTranscendental)
+    - [快速数学 -ffast-math](/0136_OPT_Math_FastMath)
   - Method
     - [基线 Baseline 与先正确再优化](/0084_OPT_Method_Baseline)
     - [Latency 与 Throughput](/0078_OPT_Method_LatencyThroughput)
@@ -80,6 +86,9 @@
   - [Strength Reduction](/0130_Loop_StrengthReduction)
   - [Loop Tiling](/0125_Loop_Tiling)
   - [Loop Unrolling](/0123_Loop_Unrolling)
+  - Vectorization
+    - [向量化报告 -fopt-info-vec](/0131_Loop_Vectorization_Report)
+    - [指针别名与 restrict](/0132_Loop_Vectorization_Restrict)
 - [内存优化](/0037_Mem)
   - [Memory Cacheline](/0036_Mem_CacheLine)
   - [Mem Bandwidth](/0075_Mem_Bandwidth)
@@ -100,6 +109,9 @@
   - [并行计算理论](/0012_PARA_Theory)
   - [Parallel Patterns](/0014_PARA_Patterns)
   - [SIMD](/0013_PARA_SIMD)
+    - [AVX-512 实战](/0133_PARA_SIMD_AVX512)
+    - [Gather 与 Scatter](/0134_PARA_SIMD_GatherScatter)
+    - [掩码与尾部处理](/0135_PARA_SIMD_Mask)
   - [OpenMP](/0032_PARA_OpenMP)
     - [OpenMP Directives](/0020_PARA_OpenMP_Directives)
     - [OpenMP 变量](/0021_PARA_OpenMP_VAR)
@@ -135,4 +147,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1824491130</sub></kbd>
+<kbd><sub>@1829361130</sub></kbd>

@@ -1036,6 +1036,87 @@
       "childLinks": []
     },
     {
+      "id": "opt Loop Vectorization Report",
+      "group": 3,
+      "title": "向量化报告 -fopt-info-vec",
+      "url": "https://junxnone.github.io/opt/#/0131_Loop_Vectorization_Report",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop Vectorization Restrict",
+      "group": 3,
+      "title": "指针别名与 restrict",
+      "url": "https://junxnone.github.io/opt/#/0132_Loop_Vectorization_Restrict",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA SIMD AVX512",
+      "group": 3,
+      "title": "AVX-512 实战",
+      "url": "https://junxnone.github.io/opt/#/0133_PARA_SIMD_AVX512",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA SIMD GatherScatter",
+      "group": 3,
+      "title": "Gather 与 Scatter",
+      "url": "https://junxnone.github.io/opt/#/0134_PARA_SIMD_GatherScatter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA SIMD Mask",
+      "group": 3,
+      "title": "掩码与尾部处理",
+      "url": "https://junxnone.github.io/opt/#/0135_PARA_SIMD_Mask",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Math FastMath",
+      "group": 3,
+      "title": "快速数学 -ffast-math",
+      "url": "https://junxnone.github.io/opt/#/0136_OPT_Math_FastMath",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Math DivisionTranscendental",
+      "group": 3,
+      "title": "减少除法与超越函数",
+      "url": "https://junxnone.github.io/opt/#/0137_OPT_Math_DivisionTranscendental",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Case Convolution",
+      "group": 3,
+      "title": "卷积优化",
+      "url": "https://junxnone.github.io/opt/#/0138_OPT_Case_Convolution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Case Stencil",
+      "group": 3,
+      "title": "Stencil 优化",
+      "url": "https://junxnone.github.io/opt/#/0139_OPT_Case_Stencil",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "opt Tools Vtune AT PS",
       "group": 4,
       "title": "Vtune Performance Snapshot",
@@ -1598,6 +1679,27 @@
     {
       "source": "opt Tools Advisor",
       "target": "opt Tools Advisor Offload",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA SIMD",
+      "target": "opt PARA SIMD AVX512",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA SIMD",
+      "target": "opt PARA SIMD GatherScatter",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA SIMD",
+      "target": "opt PARA SIMD Mask",
       "value": 3,
       "visible": true,
       "expand": true

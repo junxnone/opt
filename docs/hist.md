@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-11-30 18:29&nbsp;&nbsp; [Stencil 优化](/0139_OPT_Case_Stencil)&nbsp;&nbsp; :bookmark:OPT :bookmark:Case :bookmark:Stencil
+- 2026-11-30 18:28&nbsp;&nbsp; [卷积优化](/0138_OPT_Case_Convolution)&nbsp;&nbsp; :bookmark:OPT :bookmark:Case :bookmark:Convolution
+- 2026-11-30 18:28&nbsp;&nbsp; [减少除法与超越函数](/0137_OPT_Math_DivisionTranscendental)&nbsp;&nbsp; :bookmark:OPT :bookmark:Math :bookmark:DivisionTranscendental
+- 2026-11-30 18:28&nbsp;&nbsp; [快速数学 -ffast-math](/0136_OPT_Math_FastMath)&nbsp;&nbsp; :bookmark:OPT :bookmark:Math :bookmark:FastMath
+- 2026-11-30 18:28&nbsp;&nbsp; [掩码与尾部处理](/0135_PARA_SIMD_Mask)&nbsp;&nbsp; :bookmark:PARA :bookmark:SIMD :bookmark:Mask
+- 2026-11-30 18:28&nbsp;&nbsp; [Gather 与 Scatter](/0134_PARA_SIMD_GatherScatter)&nbsp;&nbsp; :bookmark:PARA :bookmark:SIMD :bookmark:GatherScatter
+- 2026-11-30 18:28&nbsp;&nbsp; [AVX-512 实战](/0133_PARA_SIMD_AVX512)&nbsp;&nbsp; :bookmark:PARA :bookmark:SIMD :bookmark:AVX512
+- 2026-11-30 18:28&nbsp;&nbsp; [指针别名与 restrict](/0132_Loop_Vectorization_Restrict)&nbsp;&nbsp; :bookmark:Loop :bookmark:Vectorization :bookmark:Restrict
+- 2026-11-30 18:28&nbsp;&nbsp; [向量化报告 -fopt-info-vec](/0131_Loop_Vectorization_Report)&nbsp;&nbsp; :bookmark:Loop :bookmark:Vectorization :bookmark:Report
 - 2026-11-30 18:24&nbsp;&nbsp; [Strength Reduction](/0130_Loop_StrengthReduction)&nbsp;&nbsp; :bookmark:Loop :bookmark:StrengthReduction
 - 2026-11-30 18:24&nbsp;&nbsp; [Software Pipelining](/0129_Loop_SoftwarePipelining)&nbsp;&nbsp; :bookmark:Loop :bookmark:SoftwarePipelining
 - 2026-11-30 18:24&nbsp;&nbsp; [Loop Peeling](/0128_Loop_Peeling)&nbsp;&nbsp; :bookmark:Loop :bookmark:Peeling
@@ -134,6 +143,15 @@
 
 #### **Updated**
 
+- 2026-11-30 18:29&nbsp;&nbsp; [Stencil 优化](/0139_OPT_Case_Stencil)&nbsp;&nbsp; :bookmark:OPT :bookmark:Case :bookmark:Stencil
+- 2026-11-30 18:28&nbsp;&nbsp; [卷积优化](/0138_OPT_Case_Convolution)&nbsp;&nbsp; :bookmark:OPT :bookmark:Case :bookmark:Convolution
+- 2026-11-30 18:28&nbsp;&nbsp; [减少除法与超越函数](/0137_OPT_Math_DivisionTranscendental)&nbsp;&nbsp; :bookmark:OPT :bookmark:Math :bookmark:DivisionTranscendental
+- 2026-11-30 18:28&nbsp;&nbsp; [快速数学 -ffast-math](/0136_OPT_Math_FastMath)&nbsp;&nbsp; :bookmark:OPT :bookmark:Math :bookmark:FastMath
+- 2026-11-30 18:28&nbsp;&nbsp; [掩码与尾部处理](/0135_PARA_SIMD_Mask)&nbsp;&nbsp; :bookmark:PARA :bookmark:SIMD :bookmark:Mask
+- 2026-11-30 18:28&nbsp;&nbsp; [Gather 与 Scatter](/0134_PARA_SIMD_GatherScatter)&nbsp;&nbsp; :bookmark:PARA :bookmark:SIMD :bookmark:GatherScatter
+- 2026-11-30 18:28&nbsp;&nbsp; [AVX-512 实战](/0133_PARA_SIMD_AVX512)&nbsp;&nbsp; :bookmark:PARA :bookmark:SIMD :bookmark:AVX512
+- 2026-11-30 18:28&nbsp;&nbsp; [指针别名与 restrict](/0132_Loop_Vectorization_Restrict)&nbsp;&nbsp; :bookmark:Loop :bookmark:Vectorization :bookmark:Restrict
+- 2026-11-30 18:28&nbsp;&nbsp; [向量化报告 -fopt-info-vec](/0131_Loop_Vectorization_Report)&nbsp;&nbsp; :bookmark:Loop :bookmark:Vectorization :bookmark:Report
 - 2026-11-30 18:24&nbsp;&nbsp; [Strength Reduction](/0130_Loop_StrengthReduction)&nbsp;&nbsp; :bookmark:Loop :bookmark:StrengthReduction
 - 2026-11-30 18:24&nbsp;&nbsp; [Software Pipelining](/0129_Loop_SoftwarePipelining)&nbsp;&nbsp; :bookmark:Loop :bookmark:SoftwarePipelining
 - 2026-11-30 18:24&nbsp;&nbsp; [Loop Peeling](/0128_Loop_Peeling)&nbsp;&nbsp; :bookmark:Loop :bookmark:Peeling
