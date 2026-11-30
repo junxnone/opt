@@ -4,6 +4,24 @@
 
 #### **Created**
 
+- 2026-11-30 18:09&nbsp;&nbsp; [Microbenchmark 陷阱](/0095_OPT_Bench_Pitfalls)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:Pitfalls
+- 2026-11-30 18:09&nbsp;&nbsp; [Google Benchmark](/0094_OPT_Bench_GoogleBenchmark)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:GoogleBenchmark
+- 2026-11-30 18:09&nbsp;&nbsp; [方差与统计显著性](/0093_OPT_Bench_Statistics)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:Statistics
+- 2026-11-30 18:09&nbsp;&nbsp; [I/O 与同步等待](/0092_OPT_TMA_IOWait)&nbsp;&nbsp; :bookmark:OPT :bookmark:TMA :bookmark:IOWait
+- 2026-11-30 18:09&nbsp;&nbsp; [Bad Speculation](/0091_OPT_TMA_BadSpeculation)&nbsp;&nbsp; :bookmark:OPT :bookmark:TMA :bookmark:BadSpeculation
+- 2026-11-30 18:09&nbsp;&nbsp; [Front-End Bound](/0090_OPT_TMA_FrontEnd)&nbsp;&nbsp; :bookmark:OPT :bookmark:TMA :bookmark:FrontEnd
+- 2026-11-30 18:09&nbsp;&nbsp; [Work 与 Span](/0089_OPT_Model_WorkSpan)&nbsp;&nbsp; :bookmark:OPT :bookmark:Model :bookmark:WorkSpan
+- 2026-11-30 18:09&nbsp;&nbsp; [Little's Law](/0088_OPT_Model_LittleLaw)&nbsp;&nbsp; :bookmark:OPT :bookmark:Model :bookmark:LittleLaw
+- 2026-11-30 18:09&nbsp;&nbsp; [采样与追踪的区别](/0087_OPT_Method_SamplingTracing)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:SamplingTracing
+- 2026-11-30 18:09&nbsp;&nbsp; [USE 方法](/0086_OPT_Method_USE)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:USE
+- 2026-11-30 18:09&nbsp;&nbsp; [自顶向下排查](/0085_OPT_Method_TopDown)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:TopDown
+- 2026-11-30 18:09&nbsp;&nbsp; [基线 Baseline 与先正确再优化](/0084_OPT_Method_Baseline)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:Baseline
+- 2026-11-30 18:09&nbsp;&nbsp; [LTO 链接时优化](/0083_OPT_Compiler_LTO)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:LTO
+- 2026-11-30 18:08&nbsp;&nbsp; [PGO 配置文件引导优化](/0082_OPT_Compiler_PGO)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:PGO
+- 2026-11-30 18:08&nbsp;&nbsp; [内联 inline](/0081_OPT_Compiler_Inline)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:Inline
+- 2026-11-30 18:08&nbsp;&nbsp; [编译优化选项 -O 与 -march](/0080_OPT_Compiler_Flags)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:Flags
+- 2026-11-30 18:08&nbsp;&nbsp; [Scalability](/0079_OPT_Method_Scalability)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:Scalability
+- 2026-11-30 18:08&nbsp;&nbsp; [Latency 与 Throughput](/0078_OPT_Method_LatencyThroughput)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:LatencyThroughput
 - 2026-11-28 22:28&nbsp;&nbsp; [[程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)](/0077_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-25 23:55&nbsp;&nbsp; [KernelFoundry](/0076_papers_KernelFoundry)&nbsp;&nbsp; :bookmark:papers :bookmark:KernelFoundry
 - 2026-10-16 16:35&nbsp;&nbsp; [Mem Bandwidth](/0075_Mem_Bandwidth)&nbsp;&nbsp; :bookmark:Mem :bookmark:Bandwidth
@@ -81,6 +99,24 @@
 
 #### **Updated**
 
+- 2026-11-30 18:09&nbsp;&nbsp; [Microbenchmark 陷阱](/0095_OPT_Bench_Pitfalls)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:Pitfalls
+- 2026-11-30 18:09&nbsp;&nbsp; [Google Benchmark](/0094_OPT_Bench_GoogleBenchmark)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:GoogleBenchmark
+- 2026-11-30 18:09&nbsp;&nbsp; [方差与统计显著性](/0093_OPT_Bench_Statistics)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:Statistics
+- 2026-11-30 18:09&nbsp;&nbsp; [I/O 与同步等待](/0092_OPT_TMA_IOWait)&nbsp;&nbsp; :bookmark:OPT :bookmark:TMA :bookmark:IOWait
+- 2026-11-30 18:09&nbsp;&nbsp; [Bad Speculation](/0091_OPT_TMA_BadSpeculation)&nbsp;&nbsp; :bookmark:OPT :bookmark:TMA :bookmark:BadSpeculation
+- 2026-11-30 18:09&nbsp;&nbsp; [Front-End Bound](/0090_OPT_TMA_FrontEnd)&nbsp;&nbsp; :bookmark:OPT :bookmark:TMA :bookmark:FrontEnd
+- 2026-11-30 18:09&nbsp;&nbsp; [Work 与 Span](/0089_OPT_Model_WorkSpan)&nbsp;&nbsp; :bookmark:OPT :bookmark:Model :bookmark:WorkSpan
+- 2026-11-30 18:09&nbsp;&nbsp; [Little's Law](/0088_OPT_Model_LittleLaw)&nbsp;&nbsp; :bookmark:OPT :bookmark:Model :bookmark:LittleLaw
+- 2026-11-30 18:09&nbsp;&nbsp; [采样与追踪的区别](/0087_OPT_Method_SamplingTracing)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:SamplingTracing
+- 2026-11-30 18:09&nbsp;&nbsp; [USE 方法](/0086_OPT_Method_USE)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:USE
+- 2026-11-30 18:09&nbsp;&nbsp; [自顶向下排查](/0085_OPT_Method_TopDown)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:TopDown
+- 2026-11-30 18:09&nbsp;&nbsp; [基线 Baseline 与先正确再优化](/0084_OPT_Method_Baseline)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:Baseline
+- 2026-11-30 18:09&nbsp;&nbsp; [LTO 链接时优化](/0083_OPT_Compiler_LTO)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:LTO
+- 2026-11-30 18:08&nbsp;&nbsp; [PGO 配置文件引导优化](/0082_OPT_Compiler_PGO)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:PGO
+- 2026-11-30 18:08&nbsp;&nbsp; [内联 inline](/0081_OPT_Compiler_Inline)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:Inline
+- 2026-11-30 18:08&nbsp;&nbsp; [编译优化选项 -O 与 -march](/0080_OPT_Compiler_Flags)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:Flags
+- 2026-11-30 18:08&nbsp;&nbsp; [Scalability](/0079_OPT_Method_Scalability)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:Scalability
+- 2026-11-30 18:08&nbsp;&nbsp; [Latency 与 Throughput](/0078_OPT_Method_LatencyThroughput)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:LatencyThroughput
 - 2026-11-30 00:06&nbsp;&nbsp; [[程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)](/0077_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-25 23:55&nbsp;&nbsp; [KernelFoundry](/0076_papers_KernelFoundry)&nbsp;&nbsp; :bookmark:papers :bookmark:KernelFoundry
 - 2026-10-16 16:43&nbsp;&nbsp; [Mem Allocator](/0074_Mem_Allocator)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator

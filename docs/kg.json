@@ -559,6 +559,168 @@
       "childLinks": []
     },
     {
+      "id": "opt OPT Method LatencyThroughput",
+      "group": 3,
+      "title": "Latency 与 Throughput",
+      "url": "https://junxnone.github.io/opt/#/0078_OPT_Method_LatencyThroughput",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Method Scalability",
+      "group": 3,
+      "title": "Scalability",
+      "url": "https://junxnone.github.io/opt/#/0079_OPT_Method_Scalability",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Compiler Flags",
+      "group": 3,
+      "title": "编译优化选项 -O 与 -march",
+      "url": "https://junxnone.github.io/opt/#/0080_OPT_Compiler_Flags",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Compiler Inline",
+      "group": 3,
+      "title": "内联 inline",
+      "url": "https://junxnone.github.io/opt/#/0081_OPT_Compiler_Inline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Compiler PGO",
+      "group": 3,
+      "title": "PGO 配置文件引导优化",
+      "url": "https://junxnone.github.io/opt/#/0082_OPT_Compiler_PGO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Compiler LTO",
+      "group": 3,
+      "title": "LTO 链接时优化",
+      "url": "https://junxnone.github.io/opt/#/0083_OPT_Compiler_LTO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Method Baseline",
+      "group": 3,
+      "title": "基线 Baseline 与先正确再优化",
+      "url": "https://junxnone.github.io/opt/#/0084_OPT_Method_Baseline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Method TopDown",
+      "group": 3,
+      "title": "自顶向下排查",
+      "url": "https://junxnone.github.io/opt/#/0085_OPT_Method_TopDown",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Method USE",
+      "group": 3,
+      "title": "USE 方法",
+      "url": "https://junxnone.github.io/opt/#/0086_OPT_Method_USE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Method SamplingTracing",
+      "group": 3,
+      "title": "采样与追踪的区别",
+      "url": "https://junxnone.github.io/opt/#/0087_OPT_Method_SamplingTracing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Model LittleLaw",
+      "group": 3,
+      "title": "Little's Law",
+      "url": "https://junxnone.github.io/opt/#/0088_OPT_Model_LittleLaw",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Model WorkSpan",
+      "group": 3,
+      "title": "Work 与 Span",
+      "url": "https://junxnone.github.io/opt/#/0089_OPT_Model_WorkSpan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT TMA FrontEnd",
+      "group": 3,
+      "title": "Front-End Bound",
+      "url": "https://junxnone.github.io/opt/#/0090_OPT_TMA_FrontEnd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT TMA BadSpeculation",
+      "group": 3,
+      "title": "Bad Speculation",
+      "url": "https://junxnone.github.io/opt/#/0091_OPT_TMA_BadSpeculation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT TMA IOWait",
+      "group": 3,
+      "title": "I/O 与同步等待",
+      "url": "https://junxnone.github.io/opt/#/O 与同步等待](",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Bench Statistics",
+      "group": 3,
+      "title": "方差与统计显著性",
+      "url": "https://junxnone.github.io/opt/#/0093_OPT_Bench_Statistics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Bench GoogleBenchmark",
+      "group": 3,
+      "title": "Google Benchmark",
+      "url": "https://junxnone.github.io/opt/#/0094_OPT_Bench_GoogleBenchmark",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Bench Pitfalls",
+      "group": 3,
+      "title": "Microbenchmark 陷阱",
+      "url": "https://junxnone.github.io/opt/#/0095_OPT_Bench_Pitfalls",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "opt Tools Vtune AT PS",
       "group": 4,
       "title": "Vtune Performance Snapshot",
@@ -1093,6 +1255,27 @@
     {
       "source": "opt LIB OneAPI",
       "target": "opt LIB OneAPI oneDPL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt OPT TMA",
+      "target": "opt OPT TMA FrontEnd",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt OPT TMA",
+      "target": "opt OPT TMA BadSpeculation",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt OPT TMA",
+      "target": "opt OPT TMA IOWait",
       "value": 3,
       "visible": true,
       "expand": true
