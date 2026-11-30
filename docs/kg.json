@@ -316,6 +316,15 @@
       "childLinks": []
     },
     {
+      "id": "opt Mem NonTemporal",
+      "group": 2,
+      "title": "Non-temporal Store",
+      "url": "https://junxnone.github.io/opt/#/0114_Mem_NonTemporal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "opt Tools Vtune CommandLine",
       "group": 3,
       "title": "Vtune CommandLine Mode",
@@ -856,6 +865,105 @@
       "childLinks": []
     },
     {
+      "id": "opt Mem Layout AoSSoA",
+      "group": 3,
+      "title": "AoS 与 SoA",
+      "url": "https://junxnone.github.io/opt/#/0111_Mem_Layout_AoSSoA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Mem Layout HotCold",
+      "group": 3,
+      "title": "冷热数据分离",
+      "url": "https://junxnone.github.io/opt/#/0112_Mem_Layout_HotCold",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Mem Layout CompactTypes",
+      "group": 3,
+      "title": "紧凑数据类型",
+      "url": "https://junxnone.github.io/opt/#/0113_Mem_Layout_CompactTypes",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Mem Allocator JemallocTcmalloc",
+      "group": 3,
+      "title": "jemalloc 与 tcmalloc",
+      "url": "https://junxnone.github.io/opt/#/0115_Mem_Allocator_JemallocTcmalloc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Mem Allocator Pool",
+      "group": 3,
+      "title": "内存池",
+      "url": "https://junxnone.github.io/opt/#/0116_Mem_Allocator_Pool",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Mem Allocator PMR",
+      "group": 3,
+      "title": "std::pmr",
+      "url": "https://junxnone.github.io/opt/#/0117_Mem_Allocator_PMR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Mem Allocator HotLoop",
+      "group": 3,
+      "title": "避免热循环内分配",
+      "url": "https://junxnone.github.io/opt/#/0118_Mem_Allocator_HotLoop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Branch Misprediction",
+      "group": 3,
+      "title": "分支预测失败代价",
+      "url": "https://junxnone.github.io/opt/#/0119_OPT_Branch_Misprediction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Branch Branchless",
+      "group": 3,
+      "title": "Branchless 写法",
+      "url": "https://junxnone.github.io/opt/#/0120_OPT_Branch_Branchless",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Branch LikelyUnlikely",
+      "group": 3,
+      "title": "likely 与 unlikely",
+      "url": "https://junxnone.github.io/opt/#/0121_OPT_Branch_LikelyUnlikely",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Branch LookupTable",
+      "group": 3,
+      "title": "查表替代分支",
+      "url": "https://junxnone.github.io/opt/#/0122_OPT_Branch_LookupTable",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "opt Tools Vtune AT PS",
       "group": 4,
       "title": "Vtune Performance Snapshot",
@@ -1173,6 +1281,13 @@
     {
       "source": "opt Mem",
       "target": "opt Mem Locality",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Mem",
+      "target": "opt Mem NonTemporal",
       "value": 2,
       "visible": true,
       "expand": true
@@ -1516,6 +1631,34 @@
     {
       "source": "opt OPT TMA",
       "target": "opt OPT TMA Toplev",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Mem Allocator",
+      "target": "opt Mem Allocator JemallocTcmalloc",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Mem Allocator",
+      "target": "opt Mem Allocator Pool",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Mem Allocator",
+      "target": "opt Mem Allocator PMR",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Mem Allocator",
+      "target": "opt Mem Allocator HotLoop",
       "value": 3,
       "visible": true,
       "expand": true

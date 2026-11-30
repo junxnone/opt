@@ -9,6 +9,11 @@
     - [Google Benchmark](/0094_OPT_Bench_GoogleBenchmark)
     - [Microbenchmark 陷阱](/0095_OPT_Bench_Pitfalls)
     - [方差与统计显著性](/0093_OPT_Bench_Statistics)
+  - Branch
+    - [Branchless 写法](/0120_OPT_Branch_Branchless)
+    - [likely 与 unlikely](/0121_OPT_Branch_LikelyUnlikely)
+    - [查表替代分支](/0122_OPT_Branch_LookupTable)
+    - [分支预测失败代价](/0119_OPT_Branch_Misprediction)
   - Compiler
     - [编译优化选项 -O 与 -march](/0080_OPT_Compiler_Flags)
     - [内联 inline](/0081_OPT_Compiler_Inline)
@@ -73,7 +78,16 @@
   - [Mem NUMA](/0072_Mem_NUMA)
   - [Mem TLB](/0073_Mem_TLB)
   - [Mem Allocator](/0074_Mem_Allocator)
+    - [避免热循环内分配](/0118_Mem_Allocator_HotLoop)
+    - [jemalloc 与 tcmalloc](/0115_Mem_Allocator_JemallocTcmalloc)
+    - [std::pmr](/0117_Mem_Allocator_PMR)
+    - [内存池](/0116_Mem_Allocator_Pool)
+  - Layout
+    - [AoS 与 SoA](/0111_Mem_Layout_AoSSoA)
+    - [紧凑数据类型](/0113_Mem_Layout_CompactTypes)
+    - [冷热数据分离](/0112_Mem_Layout_HotCold)
   - [Mem Locality](/0110_Mem_Locality)
+  - [Non-temporal Store](/0114_Mem_NonTemporal)
 - [并行计算](/0023_PARA)
   - [并行计算理论](/0012_PARA_Theory)
   - [Parallel Patterns](/0014_PARA_Patterns)
@@ -113,4 +127,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1816371130</sub></kbd>
+<kbd><sub>@1821421130</sub></kbd>

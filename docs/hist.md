@@ -4,6 +4,18 @@
 
 #### **Created**
 
+- 2026-11-30 18:21&nbsp;&nbsp; [查表替代分支](/0122_OPT_Branch_LookupTable)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:LookupTable
+- 2026-11-30 18:21&nbsp;&nbsp; [likely 与 unlikely](/0121_OPT_Branch_LikelyUnlikely)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:LikelyUnlikely
+- 2026-11-30 18:21&nbsp;&nbsp; [Branchless 写法](/0120_OPT_Branch_Branchless)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:Branchless
+- 2026-11-30 18:20&nbsp;&nbsp; [分支预测失败代价](/0119_OPT_Branch_Misprediction)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:Misprediction
+- 2026-11-30 18:20&nbsp;&nbsp; [避免热循环内分配](/0118_Mem_Allocator_HotLoop)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator :bookmark:HotLoop
+- 2026-11-30 18:20&nbsp;&nbsp; [std::pmr](/0117_Mem_Allocator_PMR)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator :bookmark:PMR
+- 2026-11-30 18:20&nbsp;&nbsp; [内存池](/0116_Mem_Allocator_Pool)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator :bookmark:Pool
+- 2026-11-30 18:20&nbsp;&nbsp; [jemalloc 与 tcmalloc](/0115_Mem_Allocator_JemallocTcmalloc)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator :bookmark:JemallocTcmalloc
+- 2026-11-30 18:20&nbsp;&nbsp; [Non-temporal Store](/0114_Mem_NonTemporal)&nbsp;&nbsp; :bookmark:Mem :bookmark:NonTemporal
+- 2026-11-30 18:20&nbsp;&nbsp; [紧凑数据类型](/0113_Mem_Layout_CompactTypes)&nbsp;&nbsp; :bookmark:Mem :bookmark:Layout :bookmark:CompactTypes
+- 2026-11-30 18:20&nbsp;&nbsp; [冷热数据分离](/0112_Mem_Layout_HotCold)&nbsp;&nbsp; :bookmark:Mem :bookmark:Layout :bookmark:HotCold
+- 2026-11-30 18:20&nbsp;&nbsp; [AoS 与 SoA](/0111_Mem_Layout_AoSSoA)&nbsp;&nbsp; :bookmark:Mem :bookmark:Layout :bookmark:AoSSoA
 - 2026-11-30 18:16&nbsp;&nbsp; [Mem Locality](/0110_Mem_Locality)&nbsp;&nbsp; :bookmark:Mem :bookmark:Locality
 - 2026-11-30 18:16&nbsp;&nbsp; [Advisor Offload Modeling](/0109_Tools_Advisor_Offload)&nbsp;&nbsp; :bookmark:Tools :bookmark:Advisor :bookmark:Offload
 - 2026-11-30 18:16&nbsp;&nbsp; [Advisor Vectorization 分析](/0108_Tools_Advisor_Vectorization)&nbsp;&nbsp; :bookmark:Tools :bookmark:Advisor :bookmark:Vectorization
@@ -114,6 +126,18 @@
 
 #### **Updated**
 
+- 2026-11-30 18:21&nbsp;&nbsp; [查表替代分支](/0122_OPT_Branch_LookupTable)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:LookupTable
+- 2026-11-30 18:21&nbsp;&nbsp; [likely 与 unlikely](/0121_OPT_Branch_LikelyUnlikely)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:LikelyUnlikely
+- 2026-11-30 18:21&nbsp;&nbsp; [Branchless 写法](/0120_OPT_Branch_Branchless)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:Branchless
+- 2026-11-30 18:20&nbsp;&nbsp; [分支预测失败代价](/0119_OPT_Branch_Misprediction)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:Misprediction
+- 2026-11-30 18:20&nbsp;&nbsp; [避免热循环内分配](/0118_Mem_Allocator_HotLoop)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator :bookmark:HotLoop
+- 2026-11-30 18:20&nbsp;&nbsp; [std::pmr](/0117_Mem_Allocator_PMR)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator :bookmark:PMR
+- 2026-11-30 18:20&nbsp;&nbsp; [内存池](/0116_Mem_Allocator_Pool)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator :bookmark:Pool
+- 2026-11-30 18:20&nbsp;&nbsp; [jemalloc 与 tcmalloc](/0115_Mem_Allocator_JemallocTcmalloc)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator :bookmark:JemallocTcmalloc
+- 2026-11-30 18:20&nbsp;&nbsp; [Non-temporal Store](/0114_Mem_NonTemporal)&nbsp;&nbsp; :bookmark:Mem :bookmark:NonTemporal
+- 2026-11-30 18:20&nbsp;&nbsp; [紧凑数据类型](/0113_Mem_Layout_CompactTypes)&nbsp;&nbsp; :bookmark:Mem :bookmark:Layout :bookmark:CompactTypes
+- 2026-11-30 18:20&nbsp;&nbsp; [冷热数据分离](/0112_Mem_Layout_HotCold)&nbsp;&nbsp; :bookmark:Mem :bookmark:Layout :bookmark:HotCold
+- 2026-11-30 18:20&nbsp;&nbsp; [AoS 与 SoA](/0111_Mem_Layout_AoSSoA)&nbsp;&nbsp; :bookmark:Mem :bookmark:Layout :bookmark:AoSSoA
 - 2026-11-30 18:16&nbsp;&nbsp; [Mem Locality](/0110_Mem_Locality)&nbsp;&nbsp; :bookmark:Mem :bookmark:Locality
 - 2026-11-30 18:16&nbsp;&nbsp; [Advisor Offload Modeling](/0109_Tools_Advisor_Offload)&nbsp;&nbsp; :bookmark:Tools :bookmark:Advisor :bookmark:Offload
 - 2026-11-30 18:16&nbsp;&nbsp; [Advisor Vectorization 分析](/0108_Tools_Advisor_Vectorization)&nbsp;&nbsp; :bookmark:Tools :bookmark:Advisor :bookmark:Vectorization
