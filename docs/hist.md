@@ -189,8 +189,8 @@
 
 #### **Updated**
 
+- 2026-11-30 23:15&nbsp;&nbsp; [[程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)](/0077_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-30 18:52&nbsp;&nbsp; [负载均衡](/0160_PARA_Sync_LoadBalance)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LoadBalance
-- 2026-11-30 18:52&nbsp;&nbsp; [[程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)](/0077_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-30 18:51&nbsp;&nbsp; [OpenVINO 优化](/0185_AI_OpenVINO_Optimize)&nbsp;&nbsp; :bookmark:AI :bookmark:OpenVINO :bookmark:Optimize
 - 2026-11-30 18:51&nbsp;&nbsp; [内存复用](/0184_AI_MemoryReuse)&nbsp;&nbsp; :bookmark:AI :bookmark:MemoryReuse
 - 2026-11-30 18:51&nbsp;&nbsp; [算子融合](/0183_AI_OperatorFusion)&nbsp;&nbsp; :bookmark:AI :bookmark:OperatorFusion
