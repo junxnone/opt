@@ -2,7 +2,7 @@
 Title | RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:16Z`
-Updated @| `2026-11-30T15:15:05Z`
+Updated @| `2026-11-30T15:18:22Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/opt/issues/77)
 
@@ -61,6 +61,22 @@ Edit @| [here](https://github.com/junxnone/opt/issues/77)
   - [x] [LTO](/0083_OPT_Compiler_LTO)
   - [x] [读懂汇编](https://junxnone.github.io/xwiki/#/0357_Hardware_CPU_Assembly)
 
+- 性能指标与成本模型（待细化）
+  - [ ] CPI 与 IPC 的含义与测量
+  - [ ] 周期 指令数 与时间的换算
+  - [ ] 性能计数器入门
+  - [ ] 各级存储访问延迟数量级速查
+  - [ ] Amdahl 定律在优化决策中的应用
+  - [ ] 优化收益估算与优先级排序
+- 编译与构建（待细化）
+  - [ ] 编译器优化报告解读
+  - [ ] 函数多版本 target_clones
+  - [ ] 链接顺序与代码布局 BOLT
+  - [ ] 调试符号 -g 与性能的关系
+  - [ ] 构建类型 Debug Release RelWithDebInfo
+  - [ ] 静态链接与动态链接的性能差异
+  - [ ] 动态库加载与 PLT 开销
+
 ## 2 方法论与度量
 
 - 方法论
@@ -92,6 +108,21 @@ Edit @| [here](https://github.com/junxnone/opt/issues/77)
   - [x] [关闭 Turbo 与固定频率](https://junxnone.github.io/xwiki/#/0451_Hardware_Practice_Config)
   - [x] [Google Benchmark](/0094_OPT_Bench_GoogleBenchmark)
   - [x] [Microbenchmark 陷阱](/0095_OPT_Bench_Pitfalls)
+
+- 测量实践（待细化）
+  - [ ] 绑核与固定频率的测量环境准备
+  - [ ] 预热与稳态判断
+  - [ ] 性能回归测试与 CI 集成
+  - [ ] 基准数据存储与趋势分析
+  - [ ] 真实负载回放与代表性输入
+  - [ ] 延迟直方图与 HdrHistogram
+  - [ ] 协调遗漏 Coordinated Omission
+  - [ ] A B 对比测试设计
+- 排队与容量（待细化）
+  - [ ] 排队论基础 M M 1
+  - [ ] 利用率与延迟的非线性关系
+  - [ ] 容量规划与压测方法
+  - [ ] 性能 SLO 与预算分解
 
 ## 3 剖析工具
 
@@ -146,6 +177,29 @@ Edit @| [here](https://github.com/junxnone/opt/issues/77)
   - [x] [Vectorization 分析](/0108_Tools_Advisor_Vectorization)
   - [x] [Offload Modeling](/0109_Tools_Advisor_Offload)
 
+- 系统级工具（待细化）
+  - [ ] sar 与 sysstat 历史数据
+  - [ ] iostat 与 iotop 磁盘剖析
+  - [ ] perf mem 与 perf c2c
+  - [ ] perf sched 调度分析
+  - [ ] perf trace
+  - [ ] ltrace 库调用追踪
+  - [ ] bcc 工具集
+  - [ ] heaptrack 内存分配分析
+  - [ ] Massif 堆剖析
+  - [ ] Intel PT 与处理器追踪
+  - [ ] LBR 与分支采样
+- 语言与框架剖析（待细化）
+  - [ ] Python 性能剖析 cProfile py-spy
+  - [ ] Java 性能剖析 async-profiler JFR
+  - [ ] Go pprof
+  - [ ] Rust 性能剖析 cargo flamegraph
+  - [ ] Node.js 剖析
+- 可视化与报告（待细化）
+  - [ ] 差分火焰图
+  - [ ] Speedscope 与 Perfetto
+  - [ ] 性能报告撰写模板
+
 ## 4 内存与 Cache
 
 - 原则
@@ -193,6 +247,29 @@ Edit @| [here](https://github.com/junxnone/opt/issues/77)
   - [x] [likely 与 unlikely](/0121_OPT_Branch_LikelyUnlikely)
   - [x] [查表替代分支](/0122_OPT_Branch_LookupTable)
 
+- 虚拟内存与页（待细化）
+  - [ ] 缺页中断与 page fault 剖析
+  - [ ] 内存映射 mmap 与预读
+  - [ ] 页缓存与 Direct IO
+  - [ ] 内存锁定 mlock 与预触摸
+  - [ ] 大页的使用与陷阱
+  - [ ] 内存碎片与回收
+- 数据结构与缓存（待细化）
+  - [ ] 缓存友好的哈希表
+  - [ ] B 树与缓存行
+  - [ ] 缓存遗忘算法 Cache Oblivious
+  - [ ] 数组与链表的缓存差异
+  - [ ] 位图与布隆过滤器
+  - [ ] 字符串与小字符串优化
+  - [ ] 排序算法的缓存行为
+- 缓存与带宽控制（待细化）
+  - [ ] 软件预取实战
+  - [ ] 缓存分区 CAT 与带宽分配 MBA
+  - [ ] 4K Aliasing
+  - [ ] 缓存冲突与地址偏移
+  - [ ] 内存带宽测量 STREAM 实操
+  - [ ] 非一致内存 CXL 内存的使用
+
 ## 5 循环与向量化
 
 - 循环优化
@@ -230,6 +307,39 @@ Edit @| [here](https://github.com/junxnone/opt/issues/77)
   - [x] [GEMM 分块优化](https://junxnone.github.io/xwiki/#/0412_Hardware_Practice_GEMM)
   - [x] [卷积优化](/0138_OPT_Case_Convolution)
   - [x] [Stencil 优化](/0139_OPT_Case_Stencil)
+
+- 循环变换补充（待细化）
+  - [ ] Loop Skewing
+  - [ ] Loop Unswitching
+  - [ ] Loop Coalescing
+  - [ ] Loop Sinking 与 Hoisting
+  - [ ] 多面体模型 Polyhedral
+  - [ ] 循环携带依赖分析
+  - [ ] 归纳变量与强度削减
+- 向量化实战（待细化）
+  - [ ] SSE 实战
+  - [ ] ARM NEON 与 SVE 实战
+  - [ ] 向量化的循环携带依赖处理
+  - [ ] 向量化归约 与水平操作
+  - [ ] 条件向量化与压缩存储
+  - [ ] 向量化字符串处理
+  - [ ] 向量化排序与查找
+  - [ ] SIMD 与结构体布局 AoSoA
+  - [ ] ISPC 与 SPMD 编译器
+  - [ ] Highway 实战
+- 算法案例（待细化）
+  - [ ] 矩阵转置优化
+  - [ ] 直方图优化
+  - [ ] 前缀和优化
+  - [ ] FFT 优化
+  - [ ] 稀疏矩阵向量乘 SpMV
+  - [ ] 排序优化 基数排序
+  - [ ] 图遍历 BFS 优化
+  - [ ] N 体问题
+  - [ ] 字符串匹配与 SIMD
+  - [ ] 哈希计算与 CRC 加速
+  - [ ] 图像滤波优化
+  - [ ] 压缩算法加速
 
 ## 6 多核并行
 
@@ -287,6 +397,48 @@ Edit @| [here](https://github.com/junxnone/opt/issues/77)
   - [x] [VTune Threading](/0065_Tools_Vtune_AT_Threading)
   - [x] [VTune HPC](/0066_Tools_Vtune_AT_HPC)
 
+- 并发与同步补充（待细化）
+  - [ ] 内存序 memory_order 实战
+  - [ ] 自旋锁 与退避策略
+  - [ ] 读写锁与 seqlock
+  - [ ] RCU 读拷贝更新
+  - [ ] 条件变量与信号量
+  - [ ] 屏障与 latch
+  - [ ] 原子操作的性能代价
+  - [ ] 事务内存 TSX
+  - [ ] 伪共享检测与修复实战
+  - [ ] 并发数据结构基准
+- 并行编程模型（待细化）
+  - [ ] OpenMP task 依赖 depend
+  - [ ] OpenMP taskloop
+  - [ ] OpenMP 并行归约与自定义归约
+  - [ ] OpenMP 线程亲和性实战
+  - [ ] OpenMP 调试与性能工具 OMPT
+  - [ ] Cilk 与 OpenCilk
+  - [ ] C++ 协程与异步
+  - [ ] 无栈协程调度
+  - [ ] Actor 模型
+  - [ ] 事件驱动与 epoll
+  - [ ] io_uring
+  - [ ] 异步 IO 与线程池结合
+- 分布式并行补充（待细化）
+  - [ ] MPI 集合通信 Allreduce Bcast
+  - [ ] MPI 非阻塞与计算通信重叠
+  - [ ] MPI 进程绑定与拓扑
+  - [ ] MPI 单边通信 RMA
+  - [ ] MPI 性能剖析 工具
+  - [ ] 通信模式 Halo Exchange
+  - [ ] 负载均衡 动态重划分
+  - [ ] PGAS 与 SHMEM
+- 系统调优（待细化）
+  - [ ] CPU 隔离与实时调度
+  - [ ] 中断亲和与网络调优
+  - [ ] NUMA 内存策略 numactl 实战
+  - [ ] cgroup 与容器的性能影响
+  - [ ] 虚拟机性能调优
+  - [ ] 内核参数 sysctl 调优
+  - [ ] 电源管理与频率调节策略
+
 ## 7 性能库
 
 - 总览
@@ -312,6 +464,30 @@ Edit @| [here](https://github.com/junxnone/opt/issues/77)
 - 深度学习
   - [x] [oneDNN](https://junxnone.github.io/xwiki/#/0404_Programing_Library_oneDNN)
   - [x] [oneCCL](/0170_LIB_OneAPI_oneCCL)
+
+- 数学与科学库（待细化）
+  - [ ] LAPACK 与线性方程求解
+  - [ ] BLIS
+  - [ ] SuiteSparse 与稀疏求解
+  - [ ] FFTW 与 MKL FFT
+  - [ ] oneMKL 向量数学 VM
+  - [ ] 随机数库与并行随机数
+  - [ ] Boost 与 abseil 性能容器
+- 容器与算法库（待细化）
+  - [ ] absl flat_hash_map 与 SwissTable
+  - [ ] robin hood hashing
+  - [ ] 小向量 SmallVector
+  - [ ] 并行排序库
+  - [ ] 压缩库 zstd lz4
+  - [ ] 序列化 protobuf flatbuffers
+  - [ ] JSON 解析 simdjson
+- 异构与加速库（待细化）
+  - [ ] oneDAL 与机器学习加速
+  - [ ] oneVPL 视频处理
+  - [ ] Intel IPP 实战
+  - [ ] OpenVINO 作为性能库
+  - [ ] Kokkos 与 RAJA 性能可移植
+  - [ ] Thrust 与 CUB
 
 ## 8 GPU 与异构计算
 
@@ -365,6 +541,42 @@ Edit @| [here](https://github.com/junxnone/opt/issues/77)
   - [x] [XPU Offload](/0068_Tools_Vtune_AT_XPU)
   - [x] [intel_gpu_top](https://junxnone.github.io/xwiki/#/0169_Hardware_GPU_iGPU_Tools_intelgputools)
 
+- SYCL 进阶（待细化）
+  - [ ] SYCL 内核融合
+  - [ ] SYCL 图 Graph
+  - [ ] SYCL 多设备
+  - [ ] SYCL 异常与调试
+  - [ ] SYCL 性能剖析
+  - [ ] ESIMD 实战
+  - [ ] SYCL 与 oneMKL oneDNN 集成
+- CUDA 进阶（待细化）
+  - [ ] 线程层次与占用率
+  - [ ] Warp 级原语
+  - [ ] 常量内存与纹理内存
+  - [ ] 原子操作与全局同步
+  - [ ] 协作组 Cooperative Groups
+  - [ ] CUDA Graph
+  - [ ] 统一内存与预取
+  - [ ] 寄存器溢出与 launch_bounds
+  - [ ] Tensor Core 编程 WMMA
+  - [ ] CUTLASS 与 Triton
+  - [ ] 多 GPU 与 NCCL
+- GPU 优化案例（待细化）
+  - [ ] GPU 归约优化
+  - [ ] GPU 矩阵乘优化
+  - [ ] GPU 转置与合并访存
+  - [ ] GPU 前缀和
+  - [ ] GPU 直方图
+  - [ ] GPU 排序
+  - [ ] GPU 稀疏计算
+  - [ ] FlashAttention 原理
+- Intel GPU 优化（待细化）
+  - [ ] Xe 架构特性与优化要点
+  - [ ] 子切片与 EU 占用
+  - [ ] 访存对齐与块读写
+  - [ ] Level Zero 低开销提交
+  - [ ] Intel GPU 剖析 VTune GPU
+
 ## 9 AI 推理优化
 
 - 框架剖析
@@ -381,5 +593,68 @@ Edit @| [here](https://github.com/junxnone/opt/issues/77)
 
 
 
+
+
+- 推理优化补充（待细化）
+  - [ ] 量化 INT8 PTQ 与 QAT 的性能收益
+  - [ ] 权重量化 INT4 与 LLM 推理
+  - [ ] 稀疏化与剪枝的真实加速
+  - [ ] 动态形状与静态形状的性能
+  - [ ] 批处理 动态批
+  - [ ] 多流并发推理
+  - [ ] 预处理与后处理优化
+  - [ ] 模型预热与编译缓存
+  - [ ] 延迟与吞吐模式调优
+- LLM 推理优化（待细化）
+  - [ ] Prefill 与 Decode 的性能特征
+  - [ ] KV Cache 管理与 PagedAttention
+  - [ ] Continuous Batching
+  - [ ] 投机解码
+  - [ ] FlashAttention 与注意力优化
+  - [ ] 张量并行与流水并行推理
+  - [ ] llama.cpp 性能调优
+  - [ ] vLLM 性能调优
+  - [ ] 采样与解码的 CPU 开销
+- 训练优化（待细化）
+  - [ ] 混合精度训练
+  - [ ] 数据加载与预取
+  - [ ] 激活重计算
+  - [ ] 梯度累积与通信重叠
+  - [ ] 分布式训练 DDP FSDP
+  - [ ] 训练性能剖析
+- 端到端流水线（待细化）
+  - [ ] 视频分析流水线优化
+  - [ ] 零拷贝与硬件加速解码
+  - [ ] 预处理放到 GPU
+  - [ ] 服务化部署的性能
+  - [ ] 尾延迟治理
+
+## 10 性能工程实践（待细化）
+
+- 优化流程
+  - [ ] 性能优化的完整流程
+  - [ ] 性能问题分类与排查清单
+  - [ ] 优化前后对比报告
+  - [ ] 避免过早优化与反模式
+  - [ ] 性能债务管理
+- 真实案例
+  - [ ] 案例 CPU 密集型程序优化
+  - [ ] 案例 内存带宽受限程序优化
+  - [ ] 案例 多线程扩展性差的排查
+  - [ ] 案例 延迟抖动排查
+  - [ ] 案例 推理服务吞吐优化
+  - [ ] 案例 启动时间优化
+  - [ ] 案例 内存占用优化
+- 平台差异
+  - [ ] x86 与 ARM 优化差异
+  - [ ] Intel 与 AMD 优化差异
+  - [ ] Windows 平台性能工具
+  - [ ] macOS 与 Apple Silicon 优化
+  - [ ] 嵌入式与低功耗优化
+- 能效
+  - [ ] 性能功耗比 测量
+  - [ ] RAPL 与功耗剖析
+  - [ ] DVFS 对性能测量的影响
+  - [ ] 绿色计算与碳排放估算
 
 
