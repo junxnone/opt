@@ -72,6 +72,14 @@
   - [valgrind cachegrind](/0102_Tools_Valgrind)
 - [Loop Optimization](/0049_Loop)
   - [循环合并](/0063_Loop_Fusion)
+  - [Loop Fission](/0126_Loop_Fission)
+  - [Loop Interchange](/0124_Loop_Interchange)
+  - [Loop Invariant Code Motion](/0127_Loop_InvariantMotion)
+  - [Loop Peeling](/0128_Loop_Peeling)
+  - [Software Pipelining](/0129_Loop_SoftwarePipelining)
+  - [Strength Reduction](/0130_Loop_StrengthReduction)
+  - [Loop Tiling](/0125_Loop_Tiling)
+  - [Loop Unrolling](/0123_Loop_Unrolling)
 - [内存优化](/0037_Mem)
   - [Memory Cacheline](/0036_Mem_CacheLine)
   - [Mem Bandwidth](/0075_Mem_Bandwidth)
@@ -127,4 +135,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1821421130</sub></kbd>
+<kbd><sub>@1824491130</sub></kbd>

@@ -325,6 +325,78 @@
       "childLinks": []
     },
     {
+      "id": "opt Loop Unrolling",
+      "group": 2,
+      "title": "Loop Unrolling",
+      "url": "https://junxnone.github.io/opt/#/0123_Loop_Unrolling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop Interchange",
+      "group": 2,
+      "title": "Loop Interchange",
+      "url": "https://junxnone.github.io/opt/#/0124_Loop_Interchange",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop Tiling",
+      "group": 2,
+      "title": "Loop Tiling",
+      "url": "https://junxnone.github.io/opt/#/0125_Loop_Tiling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop Fission",
+      "group": 2,
+      "title": "Loop Fission",
+      "url": "https://junxnone.github.io/opt/#/0126_Loop_Fission",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop InvariantMotion",
+      "group": 2,
+      "title": "Loop Invariant Code Motion",
+      "url": "https://junxnone.github.io/opt/#/0127_Loop_InvariantMotion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop Peeling",
+      "group": 2,
+      "title": "Loop Peeling",
+      "url": "https://junxnone.github.io/opt/#/0128_Loop_Peeling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop SoftwarePipelining",
+      "group": 2,
+      "title": "Software Pipelining",
+      "url": "https://junxnone.github.io/opt/#/0129_Loop_SoftwarePipelining",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop StrengthReduction",
+      "group": 2,
+      "title": "Strength Reduction",
+      "url": "https://junxnone.github.io/opt/#/0130_Loop_StrengthReduction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "opt Tools Vtune CommandLine",
       "group": 3,
       "title": "Vtune CommandLine Mode",
@@ -1316,6 +1388,62 @@
     {
       "source": "opt Loop",
       "target": "opt Loop Fusion",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Loop",
+      "target": "opt Loop Unrolling",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Loop",
+      "target": "opt Loop Interchange",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Loop",
+      "target": "opt Loop Tiling",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Loop",
+      "target": "opt Loop Fission",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Loop",
+      "target": "opt Loop InvariantMotion",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Loop",
+      "target": "opt Loop Peeling",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Loop",
+      "target": "opt Loop SoftwarePipelining",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Loop",
+      "target": "opt Loop StrengthReduction",
       "value": 2,
       "visible": true,
       "expand": true

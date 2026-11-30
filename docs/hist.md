@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-11-30 18:24&nbsp;&nbsp; [Strength Reduction](/0130_Loop_StrengthReduction)&nbsp;&nbsp; :bookmark:Loop :bookmark:StrengthReduction
+- 2026-11-30 18:24&nbsp;&nbsp; [Software Pipelining](/0129_Loop_SoftwarePipelining)&nbsp;&nbsp; :bookmark:Loop :bookmark:SoftwarePipelining
+- 2026-11-30 18:24&nbsp;&nbsp; [Loop Peeling](/0128_Loop_Peeling)&nbsp;&nbsp; :bookmark:Loop :bookmark:Peeling
+- 2026-11-30 18:24&nbsp;&nbsp; [Loop Invariant Code Motion](/0127_Loop_InvariantMotion)&nbsp;&nbsp; :bookmark:Loop :bookmark:InvariantMotion
+- 2026-11-30 18:24&nbsp;&nbsp; [Loop Fission](/0126_Loop_Fission)&nbsp;&nbsp; :bookmark:Loop :bookmark:Fission
+- 2026-11-30 18:24&nbsp;&nbsp; [Loop Tiling](/0125_Loop_Tiling)&nbsp;&nbsp; :bookmark:Loop :bookmark:Tiling
+- 2026-11-30 18:23&nbsp;&nbsp; [Loop Interchange](/0124_Loop_Interchange)&nbsp;&nbsp; :bookmark:Loop :bookmark:Interchange
+- 2026-11-30 18:23&nbsp;&nbsp; [Loop Unrolling](/0123_Loop_Unrolling)&nbsp;&nbsp; :bookmark:Loop :bookmark:Unrolling
 - 2026-11-30 18:21&nbsp;&nbsp; [查表替代分支](/0122_OPT_Branch_LookupTable)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:LookupTable
 - 2026-11-30 18:21&nbsp;&nbsp; [likely 与 unlikely](/0121_OPT_Branch_LikelyUnlikely)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:LikelyUnlikely
 - 2026-11-30 18:21&nbsp;&nbsp; [Branchless 写法](/0120_OPT_Branch_Branchless)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:Branchless
@@ -126,6 +134,14 @@
 
 #### **Updated**
 
+- 2026-11-30 18:24&nbsp;&nbsp; [Strength Reduction](/0130_Loop_StrengthReduction)&nbsp;&nbsp; :bookmark:Loop :bookmark:StrengthReduction
+- 2026-11-30 18:24&nbsp;&nbsp; [Software Pipelining](/0129_Loop_SoftwarePipelining)&nbsp;&nbsp; :bookmark:Loop :bookmark:SoftwarePipelining
+- 2026-11-30 18:24&nbsp;&nbsp; [Loop Peeling](/0128_Loop_Peeling)&nbsp;&nbsp; :bookmark:Loop :bookmark:Peeling
+- 2026-11-30 18:24&nbsp;&nbsp; [Loop Invariant Code Motion](/0127_Loop_InvariantMotion)&nbsp;&nbsp; :bookmark:Loop :bookmark:InvariantMotion
+- 2026-11-30 18:24&nbsp;&nbsp; [Loop Fission](/0126_Loop_Fission)&nbsp;&nbsp; :bookmark:Loop :bookmark:Fission
+- 2026-11-30 18:24&nbsp;&nbsp; [Loop Tiling](/0125_Loop_Tiling)&nbsp;&nbsp; :bookmark:Loop :bookmark:Tiling
+- 2026-11-30 18:23&nbsp;&nbsp; [Loop Interchange](/0124_Loop_Interchange)&nbsp;&nbsp; :bookmark:Loop :bookmark:Interchange
+- 2026-11-30 18:23&nbsp;&nbsp; [Loop Unrolling](/0123_Loop_Unrolling)&nbsp;&nbsp; :bookmark:Loop :bookmark:Unrolling
 - 2026-11-30 18:21&nbsp;&nbsp; [查表替代分支](/0122_OPT_Branch_LookupTable)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:LookupTable
 - 2026-11-30 18:21&nbsp;&nbsp; [likely 与 unlikely](/0121_OPT_Branch_LikelyUnlikely)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:LikelyUnlikely
 - 2026-11-30 18:21&nbsp;&nbsp; [Branchless 写法](/0120_OPT_Branch_Branchless)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:Branchless
