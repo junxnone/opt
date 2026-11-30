@@ -1,14 +1,56 @@
 mode: tree
 - @0077  # 程序性能优化 RoadMap
 - @0003  # 性能优化
+  - 方法论与度量
+    - @0078  # Latency 与 Throughput
+    - @0079  # Scalability
+    - @0084  # 基线 Baseline
+    - @0085  # 自顶向下排查
+    - @0086  # USE 方法
+    - @0087  # 采样与追踪
+    - @0088  # Little's Law
+    - @0089  # Work 与 Span
   - @0047  # TMA
+    - @0090  # Front-End Bound
+    - @0091  # Bad Speculation
+    - @0092  # I/O 与同步等待
+    - @0104  # toplev
+  - 基准测试
+    - @0093  # 方差与统计显著性
+    - @0094  # Google Benchmark
+    - @0095  # Microbenchmark 陷阱
+  - 编译选项
+    - @0080  # -O 与 -march
+    - @0081  # 内联
+    - @0082  # PGO
+    - @0083  # LTO
+  - 分支优化
+    - @0119  # 分支预测失败代价
+    - @0120  # Branchless
+    - @0121  # likely unlikely
+    - @0122  # 查表
+  - 数学优化
+    - @0136  # -ffast-math
+    - @0137  # 除法与超越函数
+  - 案例
+    - @0138  # 卷积优化
+    - @0139  # Stencil 优化
 - @0004  # 性能优化工具
   - @0005  # Linux 程序性能分析工具
+    - @0096  # top htop
+    - @0097  # vmstat mpstat pidstat
+    - @0098  # strace
+    - @0099  # 火焰图
+    - @0100  # off-CPU
+    - @0103  # eBPF bpftrace
+  - @0101  # gprof
+  - @0102  # valgrind cachegrind
   - @0006  # Intel Vtune
     - @0054  # Vtune Linux
       - @0055  # Vtune on Remote Linux
     - @0050  # Vtune Windows
     - @0007  # Vtune CommandLine Mode
+    - @0071  # Tools Vtune Pipeline
     - @0062  # Vtune Analysis Type
       - @0051  # Vtune Performance Snapshot
       - @0057  # Vtune Hotspots
@@ -22,41 +64,100 @@ mode: tree
       - @0069  # Vtune GPU Hotspots
       - @0068  # Vtune XPU Offload Analysis
       - @0061  # Vtune Anomaly Detection
+    - @0105  # 符号与源码关联
+    - @0106  # 结果对比
     - @0056  # Vtune Metrics
     - @0053  # Hardware Event-based Sampling Collection
     - @0052  # User-Mode Sampling and Tracing Colllection
     - @0010  # Vtune ITTJIT APIs
-    - @0071  # Tools Vtune Pipeline
     - @0009  # Intel Vtune iGPU Analysis
     - @0064  # Debug pytorch with vtune
   - @0008  # Intel Advisor
-- @0049  # Loop Optimization
-  - @0063  # 循环合并
+    - @0107  # Roofline 分析
+    - @0108  # Vectorization 分析
+    - @0109  # Offload Modeling
 - @0037  # 内存优化
+  - @0110  # Mem Locality
   - @0036  # Memory Cacheline
+  - 数据布局
+    - @0111  # AoS 与 SoA
+    - @0112  # 冷热数据分离
+    - @0113  # 紧凑数据类型
   - @0075  # Mem Bandwidth
-  - @0072  # Mem NUMA
+  - @0114  # Non-temporal Store
   - @0073  # Mem TLB
+  - @0072  # Mem NUMA
   - @0074  # Mem Allocator
+    - @0115  # jemalloc 与 tcmalloc
+    - @0116  # 内存池
+    - @0117  # std::pmr
+    - @0118  # 避免热循环内分配
+- @0049  # Loop Optimization
+  - @0123  # Loop Unrolling
+  - @0124  # Loop Interchange
+  - @0125  # Loop Tiling
+  - @0063  # 循环合并
+  - @0126  # Loop Fission
+  - @0127  # Loop Invariant Code Motion
+  - @0128  # Loop Peeling
+  - @0129  # Software Pipelining
+  - @0130  # Strength Reduction
+  - 向量化
+    - @0131  # 向量化报告
+    - @0132  # 指针别名与 restrict
 - @0023  # 并行计算
   - @0012  # 并行计算理论
+    - @0140  # 任务并行与数据并行
+    - @0141  # SPMD 与 SIMD
+    - @0142  # 强扩展与弱扩展
   - @0014  # Parallel Patterns
+    - @0143  # Map
+    - @0144  # Reduction
+    - @0145  # Scan
+    - @0146  # Pipeline
+    - @0147  # Fork-Join
   - @0013  # SIMD
+    - @0133  # AVX-512 实战
+    - @0134  # Gather 与 Scatter
+    - @0135  # 掩码与尾部处理
+  - 线程与同步
+    - @0148  # std::thread
+    - @0149  # pthread
+    - @0150  # 线程池
+    - @0151  # 超额订阅
+    - @0158  # 锁竞争
+    - @0159  # 无锁数据结构
+    - @0160  # 负载均衡
   - @0032  # OpenMP
     - @0020  # OpenMP Directives
     - @0021  # OpenMP 变量
+    - @0152  # schedule 调度策略
     - @0019  # OpenMP Task
+    - @0153  # 嵌套并行
     - @0025  # OpenMP SIMD
     - @0024  # OpenMP Offload
+    - @0176  # target data 映射
     - @0027  # OpenMP 绑核
     - @0028  # OpenMP API
     - @0022  # OpenMP UseCase
+  - 任务并行 TBB
+    - @0154  # parallel_for 与 parallel_reduce
+    - @0155  # Flow Graph
+    - @0156  # 并发容器
+    - @0157  # Work Stealing
   - @0035  # OpenMPI
+    - @0161  # 点对点通信
+    - @0162  # MPI + OpenMP 混合
   - @0033  # OpenCL
     - @0034  # OpenCL Install
   - @0018  # NDRange
   - @0031  # SYCL
     - @0029  # SYCL Concepts
+    - @0171  # Work-Group 与 Sub-Group
+    - @0175  # Sub-Group 函数
+    - @0172  # Barrier
+    - @0173  # USM 与 Buffer
+    - @0174  # Queue 与 Event
     - @0030  # SYCL SPIR
     - @0011  # ESIMD
     - @0017  # SYCL Projects
@@ -64,13 +165,32 @@ mode: tree
     - @0015  # 架构及相关概念
     - @0016  # DPCPP Debug
 - @0046  # GPU 性能优化
+  - 工具与 CUDA
+    - @0177  # CUDA Shared Memory
+    - @0178  # CUDA Stream
+    - @0179  # Nsight Systems
+    - @0180  # Nsight Compute
 - @0044  # 性能优化库
   - @0038  # IPP Intel Integrated Performance Primitives
   - @0039  # OneAPI
     - @0041  # IntelMKL
     - @0043  # Intel OneAPI oneDPL
+    - @0166  # oneTBB
+    - @0170  # oneCCL
     - @0042  # Level Zero
     - @0040  # OneAPI iGPU
+  - @0163  # OpenBLAS
+  - @0164  # Eigen
+  - @0165  # OpenCV 优化
   - @0045  # Highway
+  - @0167  # C++17 并行 STL
+  - @0168  # std::simd
+  - @0169  # xsimd
+- AI 推理优化
+  - @0181  # PyTorch Profiler
+  - @0182  # torch.compile
+  - @0183  # 算子融合
+  - @0184  # 内存复用
+  - @0185  # OpenVINO 优化
 - 论文 Papers
   - @0076  # KernelFoundry
