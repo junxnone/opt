@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-11-30 18:48&nbsp;&nbsp; [Nsight Systems](/0179_GPU_Nsight_Systems)&nbsp;&nbsp; :bookmark:GPU :bookmark:Nsight :bookmark:Systems
+- 2026-11-30 18:48&nbsp;&nbsp; [CUDA Stream 与异步](/0178_GPU_CUDA_Stream)&nbsp;&nbsp; :bookmark:GPU :bookmark:CUDA :bookmark:Stream
+- 2026-11-30 18:48&nbsp;&nbsp; [CUDA Shared Memory](/0177_GPU_CUDA_SharedMemory)&nbsp;&nbsp; :bookmark:GPU :bookmark:CUDA :bookmark:SharedMemory
+- 2026-11-30 18:48&nbsp;&nbsp; [OpenMP target data 映射](/0176_PARA_OpenMP_OffloadData)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMP :bookmark:OffloadData
+- 2026-11-30 18:48&nbsp;&nbsp; [Sub-Group 函数](/0175_PARA_SYCL_SubGroup)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:SubGroup
+- 2026-11-30 18:48&nbsp;&nbsp; [Queue 与 Event](/0174_PARA_SYCL_Queue)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:Queue
+- 2026-11-30 18:48&nbsp;&nbsp; [USM 与 Buffer](/0173_PARA_SYCL_Memory)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:Memory
+- 2026-11-30 18:48&nbsp;&nbsp; [Barrier](/0172_PARA_SYCL_Barrier)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:Barrier
+- 2026-11-30 18:48&nbsp;&nbsp; [Work-Group 与 Sub-Group](/0171_PARA_SYCL_WorkGroup)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:WorkGroup
 - 2026-11-30 18:44&nbsp;&nbsp; [oneCCL](/0170_LIB_OneAPI_oneCCL)&nbsp;&nbsp; :bookmark:LIB :bookmark:OneAPI :bookmark:oneCCL
 - 2026-11-30 18:43&nbsp;&nbsp; [xsimd](/0169_LIB_xsimd)&nbsp;&nbsp; :bookmark:LIB :bookmark:xsimd
 - 2026-11-30 18:43&nbsp;&nbsp; [std::simd](/0168_LIB_stdsimd)&nbsp;&nbsp; :bookmark:LIB :bookmark:stdsimd
@@ -174,6 +183,15 @@
 
 #### **Updated**
 
+- 2026-11-30 18:48&nbsp;&nbsp; [Nsight Systems](/0179_GPU_Nsight_Systems)&nbsp;&nbsp; :bookmark:GPU :bookmark:Nsight :bookmark:Systems
+- 2026-11-30 18:48&nbsp;&nbsp; [CUDA Stream 与异步](/0178_GPU_CUDA_Stream)&nbsp;&nbsp; :bookmark:GPU :bookmark:CUDA :bookmark:Stream
+- 2026-11-30 18:48&nbsp;&nbsp; [CUDA Shared Memory](/0177_GPU_CUDA_SharedMemory)&nbsp;&nbsp; :bookmark:GPU :bookmark:CUDA :bookmark:SharedMemory
+- 2026-11-30 18:48&nbsp;&nbsp; [OpenMP target data 映射](/0176_PARA_OpenMP_OffloadData)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMP :bookmark:OffloadData
+- 2026-11-30 18:48&nbsp;&nbsp; [Sub-Group 函数](/0175_PARA_SYCL_SubGroup)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:SubGroup
+- 2026-11-30 18:48&nbsp;&nbsp; [Queue 与 Event](/0174_PARA_SYCL_Queue)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:Queue
+- 2026-11-30 18:48&nbsp;&nbsp; [USM 与 Buffer](/0173_PARA_SYCL_Memory)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:Memory
+- 2026-11-30 18:48&nbsp;&nbsp; [Barrier](/0172_PARA_SYCL_Barrier)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:Barrier
+- 2026-11-30 18:48&nbsp;&nbsp; [Work-Group 与 Sub-Group](/0171_PARA_SYCL_WorkGroup)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:WorkGroup
 - 2026-11-30 18:44&nbsp;&nbsp; [oneCCL](/0170_LIB_OneAPI_oneCCL)&nbsp;&nbsp; :bookmark:LIB :bookmark:OneAPI :bookmark:oneCCL
 - 2026-11-30 18:43&nbsp;&nbsp; [xsimd](/0169_LIB_xsimd)&nbsp;&nbsp; :bookmark:LIB :bookmark:xsimd
 - 2026-11-30 18:43&nbsp;&nbsp; [std::simd](/0168_LIB_stdsimd)&nbsp;&nbsp; :bookmark:LIB :bookmark:stdsimd

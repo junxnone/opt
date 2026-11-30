@@ -130,6 +130,7 @@
     - [OpenMP API](/0028_PARA_OpenMP_API)
     - [OpenMP UseCase](/0022_PARA_OpenMP_UseCase)
     - [嵌套并行](/0153_PARA_OpenMP_Nested)
+    - [OpenMP target data 映射](/0176_PARA_OpenMP_OffloadData)
     - [schedule 调度策略](/0152_PARA_OpenMP_Schedule)
   - [OpenMPI](/0035_PARA_OpenMPI)
     - [MPI + OpenMP 混合](/0162_PARA_OpenMPI_Hybrid)
@@ -142,6 +143,11 @@
     - [SYCL SPIR](/0030_PARA_SYCL_SPIR)
     - [ESIMD](/0011_PARA_SYCL_ESIMD)
     - [SYCL Projects](/0017_PARA_SYCL_Projects)
+    - [Barrier](/0172_PARA_SYCL_Barrier)
+    - [USM 与 Buffer](/0173_PARA_SYCL_Memory)
+    - [Queue 与 Event](/0174_PARA_SYCL_Queue)
+    - [Sub-Group 函数](/0175_PARA_SYCL_SubGroup)
+    - [Work-Group 与 Sub-Group](/0171_PARA_SYCL_WorkGroup)
   - [DPC++](/0026_PARA_DPCPP)
     - [架构及相关概念](/0015_PARA_DPCPP_Arch)
     - [DPCPP Debug](/0016_PARA_DPCPP_DEBUG)
@@ -160,6 +166,11 @@
     - [std::thread](/0148_PARA_Thread_StdThread)
     - [线程池](/0150_PARA_Thread_ThreadPool)
 - [GPU 性能优化](/0046_GPU)
+  - CUDA
+    - [CUDA Shared Memory](/0177_GPU_CUDA_SharedMemory)
+    - [CUDA Stream 与异步](/0178_GPU_CUDA_Stream)
+  - Nsight
+    - [Nsight Systems](/0179_GPU_Nsight_Systems)
 - [性能优化库](/0044_LIB)
   - [IPP Intel Integrated Performance Primitives](/0038_LIB_IPP)
   - [OneAPI](/0039_LIB_OneAPI)
@@ -181,4 +192,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1844341130</sub></kbd>
+<kbd><sub>@1849331130</sub></kbd>

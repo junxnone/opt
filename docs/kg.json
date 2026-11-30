@@ -1396,6 +1396,87 @@
       "childLinks": []
     },
     {
+      "id": "opt PARA SYCL WorkGroup",
+      "group": 3,
+      "title": "Work-Group 与 Sub-Group",
+      "url": "https://junxnone.github.io/opt/#/0171_PARA_SYCL_WorkGroup",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA SYCL Barrier",
+      "group": 3,
+      "title": "Barrier",
+      "url": "https://junxnone.github.io/opt/#/0172_PARA_SYCL_Barrier",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA SYCL Memory",
+      "group": 3,
+      "title": "USM 与 Buffer",
+      "url": "https://junxnone.github.io/opt/#/0173_PARA_SYCL_Memory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA SYCL Queue",
+      "group": 3,
+      "title": "Queue 与 Event",
+      "url": "https://junxnone.github.io/opt/#/0174_PARA_SYCL_Queue",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA SYCL SubGroup",
+      "group": 3,
+      "title": "Sub-Group 函数",
+      "url": "https://junxnone.github.io/opt/#/0175_PARA_SYCL_SubGroup",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA OpenMP OffloadData",
+      "group": 3,
+      "title": "OpenMP target data 映射",
+      "url": "https://junxnone.github.io/opt/#/0176_PARA_OpenMP_OffloadData",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt GPU CUDA SharedMemory",
+      "group": 3,
+      "title": "CUDA Shared Memory",
+      "url": "https://junxnone.github.io/opt/#/0177_GPU_CUDA_SharedMemory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt GPU CUDA Stream",
+      "group": 3,
+      "title": "CUDA Stream 与异步",
+      "url": "https://junxnone.github.io/opt/#/0178_GPU_CUDA_Stream",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt GPU Nsight Systems",
+      "group": 3,
+      "title": "Nsight Systems",
+      "url": "https://junxnone.github.io/opt/#/0179_GPU_Nsight_Systems",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "opt Tools Vtune AT PS",
       "group": 4,
       "title": "Vtune Performance Snapshot",
@@ -2124,6 +2205,41 @@
       "expand": true
     },
     {
+      "source": "opt PARA SYCL",
+      "target": "opt PARA SYCL WorkGroup",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA SYCL",
+      "target": "opt PARA SYCL Barrier",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA SYCL",
+      "target": "opt PARA SYCL Memory",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA SYCL",
+      "target": "opt PARA SYCL Queue",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA SYCL",
+      "target": "opt PARA SYCL SubGroup",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "opt PARA OpenMP",
       "target": "opt PARA OpenMP Task",
       "value": 3,
@@ -2203,6 +2319,13 @@
     {
       "source": "opt PARA OpenMP",
       "target": "opt PARA OpenMPI Hybrid",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA OpenMP",
+      "target": "opt PARA OpenMP OffloadData",
       "value": 3,
       "visible": true,
       "expand": true
