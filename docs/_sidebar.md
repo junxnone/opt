@@ -190,7 +190,16 @@
   - [xsimd](/0169_LIB_xsimd)
 - 论文 Papers
   - [KernelFoundry](/0076_papers_KernelFoundry)
+- 未归类
+  - AI
+    - [内存复用](/0184_AI_MemoryReuse)
+    - OpenVINO
+      - [OpenVINO 优化](/0185_AI_OpenVINO_Optimize)
+    - [算子融合](/0183_AI_OperatorFusion)
+    - PyTorch
+      - [PyTorch Profiler](/0181_AI_PyTorch_Profiler)
+    - [torch.compile](/0182_AI_TorchCompile)
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1849491130</sub></kbd>
+<kbd><sub>@1852371130</sub></kbd>

@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-11-30 18:51&nbsp;&nbsp; [OpenVINO 优化](/0185_AI_OpenVINO_Optimize)&nbsp;&nbsp; :bookmark:AI :bookmark:OpenVINO :bookmark:Optimize
+- 2026-11-30 18:51&nbsp;&nbsp; [内存复用](/0184_AI_MemoryReuse)&nbsp;&nbsp; :bookmark:AI :bookmark:MemoryReuse
+- 2026-11-30 18:51&nbsp;&nbsp; [算子融合](/0183_AI_OperatorFusion)&nbsp;&nbsp; :bookmark:AI :bookmark:OperatorFusion
+- 2026-11-30 18:51&nbsp;&nbsp; [torch.compile](/0182_AI_TorchCompile)&nbsp;&nbsp; :bookmark:AI :bookmark:TorchCompile
+- 2026-11-30 18:51&nbsp;&nbsp; [PyTorch Profiler](/0181_AI_PyTorch_Profiler)&nbsp;&nbsp; :bookmark:AI :bookmark:PyTorch :bookmark:Profiler
 - 2026-11-30 18:49&nbsp;&nbsp; [Nsight Compute](/0180_GPU_Nsight_Compute)&nbsp;&nbsp; :bookmark:GPU :bookmark:Nsight :bookmark:Compute
 - 2026-11-30 18:48&nbsp;&nbsp; [Nsight Systems](/0179_GPU_Nsight_Systems)&nbsp;&nbsp; :bookmark:GPU :bookmark:Nsight :bookmark:Systems
 - 2026-11-30 18:48&nbsp;&nbsp; [CUDA Stream 与异步](/0178_GPU_CUDA_Stream)&nbsp;&nbsp; :bookmark:GPU :bookmark:CUDA :bookmark:Stream
@@ -184,6 +189,11 @@
 
 #### **Updated**
 
+- 2026-11-30 18:51&nbsp;&nbsp; [OpenVINO 优化](/0185_AI_OpenVINO_Optimize)&nbsp;&nbsp; :bookmark:AI :bookmark:OpenVINO :bookmark:Optimize
+- 2026-11-30 18:51&nbsp;&nbsp; [内存复用](/0184_AI_MemoryReuse)&nbsp;&nbsp; :bookmark:AI :bookmark:MemoryReuse
+- 2026-11-30 18:51&nbsp;&nbsp; [算子融合](/0183_AI_OperatorFusion)&nbsp;&nbsp; :bookmark:AI :bookmark:OperatorFusion
+- 2026-11-30 18:51&nbsp;&nbsp; [torch.compile](/0182_AI_TorchCompile)&nbsp;&nbsp; :bookmark:AI :bookmark:TorchCompile
+- 2026-11-30 18:51&nbsp;&nbsp; [PyTorch Profiler](/0181_AI_PyTorch_Profiler)&nbsp;&nbsp; :bookmark:AI :bookmark:PyTorch :bookmark:Profiler
 - 2026-11-30 18:49&nbsp;&nbsp; [Nsight Compute](/0180_GPU_Nsight_Compute)&nbsp;&nbsp; :bookmark:GPU :bookmark:Nsight :bookmark:Compute
 - 2026-11-30 18:48&nbsp;&nbsp; [Nsight Systems](/0179_GPU_Nsight_Systems)&nbsp;&nbsp; :bookmark:GPU :bookmark:Nsight :bookmark:Systems
 - 2026-11-30 18:48&nbsp;&nbsp; [CUDA Stream 与异步](/0178_GPU_CUDA_Stream)&nbsp;&nbsp; :bookmark:GPU :bookmark:CUDA :bookmark:Stream

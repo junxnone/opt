@@ -451,6 +451,33 @@
       "childLinks": []
     },
     {
+      "id": "opt AI TorchCompile",
+      "group": 2,
+      "title": "torch.compile",
+      "url": "https://junxnone.github.io/opt/#/0182_AI_TorchCompile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt AI OperatorFusion",
+      "group": 2,
+      "title": "算子融合",
+      "url": "https://junxnone.github.io/opt/#/0183_AI_OperatorFusion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt AI MemoryReuse",
+      "group": 2,
+      "title": "内存复用",
+      "url": "https://junxnone.github.io/opt/#/0184_AI_MemoryReuse",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "opt Tools Vtune CommandLine",
       "group": 3,
       "title": "Vtune CommandLine Mode",
@@ -1481,6 +1508,24 @@
       "group": 3,
       "title": "Nsight Compute",
       "url": "https://junxnone.github.io/opt/#/0180_GPU_Nsight_Compute",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt AI PyTorch Profiler",
+      "group": 3,
+      "title": "PyTorch Profiler",
+      "url": "https://junxnone.github.io/opt/#/0181_AI_PyTorch_Profiler",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt AI OpenVINO Optimize",
+      "group": 3,
+      "title": "OpenVINO 优化",
+      "url": "https://junxnone.github.io/opt/#/0185_AI_OpenVINO_Optimize",
       "visible": true,
       "expand": true,
       "childLinks": []
