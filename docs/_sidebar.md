@@ -170,6 +170,7 @@
     - [CUDA Shared Memory](/0177_GPU_CUDA_SharedMemory)
     - [CUDA Stream 与异步](/0178_GPU_CUDA_Stream)
   - Nsight
+    - [Nsight Compute](/0180_GPU_Nsight_Compute)
     - [Nsight Systems](/0179_GPU_Nsight_Systems)
 - [性能优化库](/0044_LIB)
   - [IPP Intel Integrated Performance Primitives](/0038_LIB_IPP)
@@ -192,4 +193,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1849331130</sub></kbd>
+<kbd><sub>@1849491130</sub></kbd>

@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-11-30 18:49&nbsp;&nbsp; [Nsight Compute](/0180_GPU_Nsight_Compute)&nbsp;&nbsp; :bookmark:GPU :bookmark:Nsight :bookmark:Compute
 - 2026-11-30 18:48&nbsp;&nbsp; [Nsight Systems](/0179_GPU_Nsight_Systems)&nbsp;&nbsp; :bookmark:GPU :bookmark:Nsight :bookmark:Systems
 - 2026-11-30 18:48&nbsp;&nbsp; [CUDA Stream 与异步](/0178_GPU_CUDA_Stream)&nbsp;&nbsp; :bookmark:GPU :bookmark:CUDA :bookmark:Stream
 - 2026-11-30 18:48&nbsp;&nbsp; [CUDA Shared Memory](/0177_GPU_CUDA_SharedMemory)&nbsp;&nbsp; :bookmark:GPU :bookmark:CUDA :bookmark:SharedMemory
@@ -183,6 +184,7 @@
 
 #### **Updated**
 
+- 2026-11-30 18:49&nbsp;&nbsp; [Nsight Compute](/0180_GPU_Nsight_Compute)&nbsp;&nbsp; :bookmark:GPU :bookmark:Nsight :bookmark:Compute
 - 2026-11-30 18:48&nbsp;&nbsp; [Nsight Systems](/0179_GPU_Nsight_Systems)&nbsp;&nbsp; :bookmark:GPU :bookmark:Nsight :bookmark:Systems
 - 2026-11-30 18:48&nbsp;&nbsp; [CUDA Stream 与异步](/0178_GPU_CUDA_Stream)&nbsp;&nbsp; :bookmark:GPU :bookmark:CUDA :bookmark:Stream
 - 2026-11-30 18:48&nbsp;&nbsp; [CUDA Shared Memory](/0177_GPU_CUDA_SharedMemory)&nbsp;&nbsp; :bookmark:GPU :bookmark:CUDA :bookmark:SharedMemory

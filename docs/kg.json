@@ -1477,6 +1477,15 @@
       "childLinks": []
     },
     {
+      "id": "opt GPU Nsight Compute",
+      "group": 3,
+      "title": "Nsight Compute",
+      "url": "https://junxnone.github.io/opt/#/0180_GPU_Nsight_Compute",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "opt Tools Vtune AT PS",
       "group": 4,
       "title": "Vtune Performance Snapshot",
