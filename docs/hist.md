@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-11-30 18:40&nbsp;&nbsp; [MPI + OpenMP 混合](/0162_PARA_OpenMPI_Hybrid)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMPI :bookmark:Hybrid
+- 2026-11-30 18:40&nbsp;&nbsp; [点对点通信](/0161_PARA_OpenMPI_PointToPoint)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMPI :bookmark:PointToPoint
+- 2026-11-30 18:40&nbsp;&nbsp; [负载均衡](/0160_PARA_Sync_LoadBalance)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LoadBalance
+- 2026-11-30 18:40&nbsp;&nbsp; [无锁数据结构](/0159_PARA_Sync_LockFree)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LockFree
+- 2026-11-30 18:39&nbsp;&nbsp; [锁竞争](/0158_PARA_Sync_LockContention)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LockContention
+- 2026-11-30 18:39&nbsp;&nbsp; [Work Stealing](/0157_PARA_TBB_WorkStealing)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:WorkStealing
+- 2026-11-30 18:39&nbsp;&nbsp; [并发容器](/0156_PARA_TBB_Containers)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:Containers
+- 2026-11-30 18:39&nbsp;&nbsp; [Flow Graph](/0155_PARA_TBB_FlowGraph)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:FlowGraph
+- 2026-11-30 18:39&nbsp;&nbsp; [parallel_for 与 parallel_reduce](/0154_PARA_TBB_ParallelFor)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:ParallelFor
+- 2026-11-30 18:39&nbsp;&nbsp; [嵌套并行](/0153_PARA_OpenMP_Nested)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMP :bookmark:Nested
 - 2026-11-30 18:34&nbsp;&nbsp; [schedule 调度策略](/0152_PARA_OpenMP_Schedule)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMP :bookmark:Schedule
 - 2026-11-30 18:34&nbsp;&nbsp; [超额订阅 Oversubscription](/0151_PARA_Thread_Oversubscription)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:Oversubscription
 - 2026-11-30 18:34&nbsp;&nbsp; [线程池](/0150_PARA_Thread_ThreadPool)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:ThreadPool
@@ -156,6 +166,16 @@
 
 #### **Updated**
 
+- 2026-11-30 18:40&nbsp;&nbsp; [MPI + OpenMP 混合](/0162_PARA_OpenMPI_Hybrid)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMPI :bookmark:Hybrid
+- 2026-11-30 18:40&nbsp;&nbsp; [点对点通信](/0161_PARA_OpenMPI_PointToPoint)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMPI :bookmark:PointToPoint
+- 2026-11-30 18:40&nbsp;&nbsp; [负载均衡](/0160_PARA_Sync_LoadBalance)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LoadBalance
+- 2026-11-30 18:40&nbsp;&nbsp; [无锁数据结构](/0159_PARA_Sync_LockFree)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LockFree
+- 2026-11-30 18:39&nbsp;&nbsp; [锁竞争](/0158_PARA_Sync_LockContention)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LockContention
+- 2026-11-30 18:39&nbsp;&nbsp; [Work Stealing](/0157_PARA_TBB_WorkStealing)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:WorkStealing
+- 2026-11-30 18:39&nbsp;&nbsp; [并发容器](/0156_PARA_TBB_Containers)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:Containers
+- 2026-11-30 18:39&nbsp;&nbsp; [Flow Graph](/0155_PARA_TBB_FlowGraph)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:FlowGraph
+- 2026-11-30 18:39&nbsp;&nbsp; [parallel_for 与 parallel_reduce](/0154_PARA_TBB_ParallelFor)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:ParallelFor
+- 2026-11-30 18:39&nbsp;&nbsp; [嵌套并行](/0153_PARA_OpenMP_Nested)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMP :bookmark:Nested
 - 2026-11-30 18:34&nbsp;&nbsp; [schedule 调度策略](/0152_PARA_OpenMP_Schedule)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMP :bookmark:Schedule
 - 2026-11-30 18:34&nbsp;&nbsp; [超额订阅 Oversubscription](/0151_PARA_Thread_Oversubscription)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:Oversubscription
 - 2026-11-30 18:34&nbsp;&nbsp; [线程池](/0150_PARA_Thread_ThreadPool)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:ThreadPool

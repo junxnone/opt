@@ -129,8 +129,11 @@
     - [OpenMP 绑核](/0027_PARA_OpenMP_BindCore)
     - [OpenMP API](/0028_PARA_OpenMP_API)
     - [OpenMP UseCase](/0022_PARA_OpenMP_UseCase)
+    - [嵌套并行](/0153_PARA_OpenMP_Nested)
     - [schedule 调度策略](/0152_PARA_OpenMP_Schedule)
   - [OpenMPI](/0035_PARA_OpenMPI)
+    - [MPI + OpenMP 混合](/0162_PARA_OpenMPI_Hybrid)
+    - [点对点通信](/0161_PARA_OpenMPI_PointToPoint)
   - [OpenCL](/0033_PARA_OpenCL)
     - [OpenCL Install](/0034_PARA_OpenCL_Install)
   - [NDRange](/0018_PARA_NDRange)
@@ -142,6 +145,15 @@
   - [DPC++](/0026_PARA_DPCPP)
     - [架构及相关概念](/0015_PARA_DPCPP_Arch)
     - [DPCPP Debug](/0016_PARA_DPCPP_DEBUG)
+  - Sync
+    - [负载均衡](/0160_PARA_Sync_LoadBalance)
+    - [锁竞争](/0158_PARA_Sync_LockContention)
+    - [无锁数据结构](/0159_PARA_Sync_LockFree)
+  - TBB
+    - [并发容器](/0156_PARA_TBB_Containers)
+    - [Flow Graph](/0155_PARA_TBB_FlowGraph)
+    - [parallel_for 与 parallel_reduce](/0154_PARA_TBB_ParallelFor)
+    - [Work Stealing](/0157_PARA_TBB_WorkStealing)
   - Thread
     - [超额订阅 Oversubscription](/0151_PARA_Thread_Oversubscription)
     - [pthread](/0149_PARA_Thread_Pthread)
@@ -161,4 +173,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1835091130</sub></kbd>
+<kbd><sub>@1840391130</sub></kbd>

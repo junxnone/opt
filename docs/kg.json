@@ -1234,6 +1234,96 @@
       "childLinks": []
     },
     {
+      "id": "opt PARA OpenMP Nested",
+      "group": 3,
+      "title": "嵌套并行",
+      "url": "https://junxnone.github.io/opt/#/0153_PARA_OpenMP_Nested",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA TBB ParallelFor",
+      "group": 3,
+      "title": "parallel_for 与 parallel_reduce",
+      "url": "https://junxnone.github.io/opt/#/0154_PARA_TBB_ParallelFor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA TBB FlowGraph",
+      "group": 3,
+      "title": "Flow Graph",
+      "url": "https://junxnone.github.io/opt/#/0155_PARA_TBB_FlowGraph",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA TBB Containers",
+      "group": 3,
+      "title": "并发容器",
+      "url": "https://junxnone.github.io/opt/#/0156_PARA_TBB_Containers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA TBB WorkStealing",
+      "group": 3,
+      "title": "Work Stealing",
+      "url": "https://junxnone.github.io/opt/#/0157_PARA_TBB_WorkStealing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Sync LockContention",
+      "group": 3,
+      "title": "锁竞争",
+      "url": "https://junxnone.github.io/opt/#/0158_PARA_Sync_LockContention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Sync LockFree",
+      "group": 3,
+      "title": "无锁数据结构",
+      "url": "https://junxnone.github.io/opt/#/0159_PARA_Sync_LockFree",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Sync LoadBalance",
+      "group": 3,
+      "title": "负载均衡",
+      "url": "https://junxnone.github.io/opt/#/0160_PARA_Sync_LoadBalance",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA OpenMPI PointToPoint",
+      "group": 3,
+      "title": "点对点通信",
+      "url": "https://junxnone.github.io/opt/#/0161_PARA_OpenMPI_PointToPoint",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA OpenMPI Hybrid",
+      "group": 3,
+      "title": "MPI + OpenMP 混合",
+      "url": "https://junxnone.github.io/opt/#/0162_PARA_OpenMPI_Hybrid",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "opt Tools Vtune AT PS",
       "group": 4,
       "title": "Vtune Performance Snapshot",
@@ -1983,8 +2073,43 @@
       "expand": true
     },
     {
+      "source": "opt PARA OpenMP",
+      "target": "opt PARA OpenMP Nested",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA OpenMP",
+      "target": "opt PARA OpenMPI PointToPoint",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA OpenMP",
+      "target": "opt PARA OpenMPI Hybrid",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "opt PARA OpenCL",
       "target": "opt PARA OpenCL Install",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA OpenMPI",
+      "target": "opt PARA OpenMPI PointToPoint",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA OpenMPI",
+      "target": "opt PARA OpenMPI Hybrid",
       "value": 3,
       "visible": true,
       "expand": true
