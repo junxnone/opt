@@ -4,6 +4,19 @@
 
 #### **Created**
 
+- 2026-11-30 18:34&nbsp;&nbsp; [schedule 调度策略](/0152_PARA_OpenMP_Schedule)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMP :bookmark:Schedule
+- 2026-11-30 18:34&nbsp;&nbsp; [超额订阅 Oversubscription](/0151_PARA_Thread_Oversubscription)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:Oversubscription
+- 2026-11-30 18:34&nbsp;&nbsp; [线程池](/0150_PARA_Thread_ThreadPool)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:ThreadPool
+- 2026-11-30 18:34&nbsp;&nbsp; [pthread](/0149_PARA_Thread_Pthread)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:Pthread
+- 2026-11-30 18:34&nbsp;&nbsp; [std::thread](/0148_PARA_Thread_StdThread)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:StdThread
+- 2026-11-30 18:34&nbsp;&nbsp; [Fork-Join](/0147_PARA_Patterns_ForkJoin)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:ForkJoin
+- 2026-11-30 18:34&nbsp;&nbsp; [Pipeline](/0146_PARA_Patterns_Pipeline)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:Pipeline
+- 2026-11-30 18:34&nbsp;&nbsp; [Scan](/0145_PARA_Patterns_Scan)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:Scan
+- 2026-11-30 18:34&nbsp;&nbsp; [Reduction](/0144_PARA_Patterns_Reduction)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:Reduction
+- 2026-11-30 18:34&nbsp;&nbsp; [Map](/0143_PARA_Patterns_Map)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:Map
+- 2026-11-30 18:34&nbsp;&nbsp; [强扩展与弱扩展](/0142_PARA_Theory_Scaling)&nbsp;&nbsp; :bookmark:PARA :bookmark:Theory :bookmark:Scaling
+- 2026-11-30 18:34&nbsp;&nbsp; [SPMD 与 SIMD](/0141_PARA_Theory_SPMD)&nbsp;&nbsp; :bookmark:PARA :bookmark:Theory :bookmark:SPMD
+- 2026-11-30 18:33&nbsp;&nbsp; [任务并行与数据并行](/0140_PARA_Theory_TaskDataParallel)&nbsp;&nbsp; :bookmark:PARA :bookmark:Theory :bookmark:TaskDataParallel
 - 2026-11-30 18:29&nbsp;&nbsp; [Stencil 优化](/0139_OPT_Case_Stencil)&nbsp;&nbsp; :bookmark:OPT :bookmark:Case :bookmark:Stencil
 - 2026-11-30 18:28&nbsp;&nbsp; [卷积优化](/0138_OPT_Case_Convolution)&nbsp;&nbsp; :bookmark:OPT :bookmark:Case :bookmark:Convolution
 - 2026-11-30 18:28&nbsp;&nbsp; [减少除法与超越函数](/0137_OPT_Math_DivisionTranscendental)&nbsp;&nbsp; :bookmark:OPT :bookmark:Math :bookmark:DivisionTranscendental
@@ -143,6 +156,19 @@
 
 #### **Updated**
 
+- 2026-11-30 18:34&nbsp;&nbsp; [schedule 调度策略](/0152_PARA_OpenMP_Schedule)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMP :bookmark:Schedule
+- 2026-11-30 18:34&nbsp;&nbsp; [超额订阅 Oversubscription](/0151_PARA_Thread_Oversubscription)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:Oversubscription
+- 2026-11-30 18:34&nbsp;&nbsp; [线程池](/0150_PARA_Thread_ThreadPool)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:ThreadPool
+- 2026-11-30 18:34&nbsp;&nbsp; [pthread](/0149_PARA_Thread_Pthread)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:Pthread
+- 2026-11-30 18:34&nbsp;&nbsp; [std::thread](/0148_PARA_Thread_StdThread)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:StdThread
+- 2026-11-30 18:34&nbsp;&nbsp; [Fork-Join](/0147_PARA_Patterns_ForkJoin)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:ForkJoin
+- 2026-11-30 18:34&nbsp;&nbsp; [Pipeline](/0146_PARA_Patterns_Pipeline)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:Pipeline
+- 2026-11-30 18:34&nbsp;&nbsp; [Scan](/0145_PARA_Patterns_Scan)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:Scan
+- 2026-11-30 18:34&nbsp;&nbsp; [Reduction](/0144_PARA_Patterns_Reduction)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:Reduction
+- 2026-11-30 18:34&nbsp;&nbsp; [Map](/0143_PARA_Patterns_Map)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:Map
+- 2026-11-30 18:34&nbsp;&nbsp; [强扩展与弱扩展](/0142_PARA_Theory_Scaling)&nbsp;&nbsp; :bookmark:PARA :bookmark:Theory :bookmark:Scaling
+- 2026-11-30 18:34&nbsp;&nbsp; [SPMD 与 SIMD](/0141_PARA_Theory_SPMD)&nbsp;&nbsp; :bookmark:PARA :bookmark:Theory :bookmark:SPMD
+- 2026-11-30 18:33&nbsp;&nbsp; [任务并行与数据并行](/0140_PARA_Theory_TaskDataParallel)&nbsp;&nbsp; :bookmark:PARA :bookmark:Theory :bookmark:TaskDataParallel
 - 2026-11-30 18:29&nbsp;&nbsp; [Stencil 优化](/0139_OPT_Case_Stencil)&nbsp;&nbsp; :bookmark:OPT :bookmark:Case :bookmark:Stencil
 - 2026-11-30 18:28&nbsp;&nbsp; [卷积优化](/0138_OPT_Case_Convolution)&nbsp;&nbsp; :bookmark:OPT :bookmark:Case :bookmark:Convolution
 - 2026-11-30 18:28&nbsp;&nbsp; [减少除法与超越函数](/0137_OPT_Math_DivisionTranscendental)&nbsp;&nbsp; :bookmark:OPT :bookmark:Math :bookmark:DivisionTranscendental

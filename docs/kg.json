@@ -1117,6 +1117,123 @@
       "childLinks": []
     },
     {
+      "id": "opt PARA Theory TaskDataParallel",
+      "group": 3,
+      "title": "任务并行与数据并行",
+      "url": "https://junxnone.github.io/opt/#/0140_PARA_Theory_TaskDataParallel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Theory SPMD",
+      "group": 3,
+      "title": "SPMD 与 SIMD",
+      "url": "https://junxnone.github.io/opt/#/0141_PARA_Theory_SPMD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Theory Scaling",
+      "group": 3,
+      "title": "强扩展与弱扩展",
+      "url": "https://junxnone.github.io/opt/#/0142_PARA_Theory_Scaling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Patterns Map",
+      "group": 3,
+      "title": "Map",
+      "url": "https://junxnone.github.io/opt/#/0143_PARA_Patterns_Map",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Patterns Reduction",
+      "group": 3,
+      "title": "Reduction",
+      "url": "https://junxnone.github.io/opt/#/0144_PARA_Patterns_Reduction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Patterns Scan",
+      "group": 3,
+      "title": "Scan",
+      "url": "https://junxnone.github.io/opt/#/0145_PARA_Patterns_Scan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Patterns Pipeline",
+      "group": 3,
+      "title": "Pipeline",
+      "url": "https://junxnone.github.io/opt/#/0146_PARA_Patterns_Pipeline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Patterns ForkJoin",
+      "group": 3,
+      "title": "Fork-Join",
+      "url": "https://junxnone.github.io/opt/#/0147_PARA_Patterns_ForkJoin",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Thread StdThread",
+      "group": 3,
+      "title": "std::thread",
+      "url": "https://junxnone.github.io/opt/#/0148_PARA_Thread_StdThread",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Thread Pthread",
+      "group": 3,
+      "title": "pthread",
+      "url": "https://junxnone.github.io/opt/#/0149_PARA_Thread_Pthread",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Thread ThreadPool",
+      "group": 3,
+      "title": "线程池",
+      "url": "https://junxnone.github.io/opt/#/0150_PARA_Thread_ThreadPool",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Thread Oversubscription",
+      "group": 3,
+      "title": "超额订阅 Oversubscription",
+      "url": "https://junxnone.github.io/opt/#/0151_PARA_Thread_Oversubscription",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA OpenMP Schedule",
+      "group": 3,
+      "title": "schedule 调度策略",
+      "url": "https://junxnone.github.io/opt/#/0152_PARA_OpenMP_Schedule",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "opt Tools Vtune AT PS",
       "group": 4,
       "title": "Vtune Performance Snapshot",
@@ -1684,6 +1801,27 @@
       "expand": true
     },
     {
+      "source": "opt PARA Theory",
+      "target": "opt PARA Theory TaskDataParallel",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA Theory",
+      "target": "opt PARA Theory SPMD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA Theory",
+      "target": "opt PARA Theory Scaling",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "opt PARA SIMD",
       "target": "opt PARA SIMD AVX512",
       "value": 3,
@@ -1700,6 +1838,41 @@
     {
       "source": "opt PARA SIMD",
       "target": "opt PARA SIMD Mask",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA Patterns",
+      "target": "opt PARA Patterns Map",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA Patterns",
+      "target": "opt PARA Patterns Reduction",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA Patterns",
+      "target": "opt PARA Patterns Scan",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA Patterns",
+      "target": "opt PARA Patterns Pipeline",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA Patterns",
+      "target": "opt PARA Patterns ForkJoin",
       "value": 3,
       "visible": true,
       "expand": true
@@ -1798,6 +1971,13 @@
     {
       "source": "opt PARA OpenMP",
       "target": "opt PARA OpenMP API",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA OpenMP",
+      "target": "opt PARA OpenMP Schedule",
       "value": 3,
       "visible": true,
       "expand": true

@@ -107,7 +107,15 @@
   - [Non-temporal Store](/0114_Mem_NonTemporal)
 - [并行计算](/0023_PARA)
   - [并行计算理论](/0012_PARA_Theory)
+    - [SPMD 与 SIMD](/0141_PARA_Theory_SPMD)
+    - [强扩展与弱扩展](/0142_PARA_Theory_Scaling)
+    - [任务并行与数据并行](/0140_PARA_Theory_TaskDataParallel)
   - [Parallel Patterns](/0014_PARA_Patterns)
+    - [Fork-Join](/0147_PARA_Patterns_ForkJoin)
+    - [Map](/0143_PARA_Patterns_Map)
+    - [Pipeline](/0146_PARA_Patterns_Pipeline)
+    - [Reduction](/0144_PARA_Patterns_Reduction)
+    - [Scan](/0145_PARA_Patterns_Scan)
   - [SIMD](/0013_PARA_SIMD)
     - [AVX-512 实战](/0133_PARA_SIMD_AVX512)
     - [Gather 与 Scatter](/0134_PARA_SIMD_GatherScatter)
@@ -121,6 +129,7 @@
     - [OpenMP 绑核](/0027_PARA_OpenMP_BindCore)
     - [OpenMP API](/0028_PARA_OpenMP_API)
     - [OpenMP UseCase](/0022_PARA_OpenMP_UseCase)
+    - [schedule 调度策略](/0152_PARA_OpenMP_Schedule)
   - [OpenMPI](/0035_PARA_OpenMPI)
   - [OpenCL](/0033_PARA_OpenCL)
     - [OpenCL Install](/0034_PARA_OpenCL_Install)
@@ -133,6 +142,11 @@
   - [DPC++](/0026_PARA_DPCPP)
     - [架构及相关概念](/0015_PARA_DPCPP_Arch)
     - [DPCPP Debug](/0016_PARA_DPCPP_DEBUG)
+  - Thread
+    - [超额订阅 Oversubscription](/0151_PARA_Thread_Oversubscription)
+    - [pthread](/0149_PARA_Thread_Pthread)
+    - [std::thread](/0148_PARA_Thread_StdThread)
+    - [线程池](/0150_PARA_Thread_ThreadPool)
 - [GPU 性能优化](/0046_GPU)
 - [性能优化库](/0044_LIB)
   - [IPP Intel Integrated Performance Primitives](/0038_LIB_IPP)
@@ -147,4 +161,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1829361130</sub></kbd>
+<kbd><sub>@1835091130</sub></kbd>
