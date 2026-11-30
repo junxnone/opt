@@ -3,7 +3,7 @@
 | Title     | RoadMap                                           |
 | --------- | ------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:16Z`                            |
-| Updated @ | `2026-11-30T15:18:22Z`                            |
+| Updated @ | `2026-11-30T16:12:48Z`                            |
 | Labels    | \`\`                                              |
 | Edit @    | [here](https://github.com/junxnone/opt/issues/77) |
 
@@ -124,7 +124,7 @@
       - [ ] 函数多版本 target\_clones
       - [ ] 链接顺序与代码布局 BOLT
       - [ ] 调试符号 -g 与性能的关系
-      - [ ] 构建类型 Debug Release RelWithDebInfo
+      - [ ] 构建类型 Debug 与 Release
       - [ ] 静态链接与动态链接的性能差异
       - [ ] 动态库加载与 PLT 开销
 
