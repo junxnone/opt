@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-11-30 18:44&nbsp;&nbsp; [oneCCL](/0170_LIB_OneAPI_oneCCL)&nbsp;&nbsp; :bookmark:LIB :bookmark:OneAPI :bookmark:oneCCL
+- 2026-11-30 18:43&nbsp;&nbsp; [xsimd](/0169_LIB_xsimd)&nbsp;&nbsp; :bookmark:LIB :bookmark:xsimd
+- 2026-11-30 18:43&nbsp;&nbsp; [std::simd](/0168_LIB_stdsimd)&nbsp;&nbsp; :bookmark:LIB :bookmark:stdsimd
+- 2026-11-30 18:43&nbsp;&nbsp; [C++17 并行 STL](/0167_LIB_ParallelSTL)&nbsp;&nbsp; :bookmark:LIB :bookmark:ParallelSTL
+- 2026-11-30 18:43&nbsp;&nbsp; [oneTBB](/0166_LIB_OneAPI_oneTBB)&nbsp;&nbsp; :bookmark:LIB :bookmark:OneAPI :bookmark:oneTBB
+- 2026-11-30 18:43&nbsp;&nbsp; [OpenCV 优化](/0165_LIB_OpenCV)&nbsp;&nbsp; :bookmark:LIB :bookmark:OpenCV
+- 2026-11-30 18:43&nbsp;&nbsp; [Eigen](/0164_LIB_Eigen)&nbsp;&nbsp; :bookmark:LIB :bookmark:Eigen
+- 2026-11-30 18:43&nbsp;&nbsp; [OpenBLAS](/0163_LIB_OpenBLAS)&nbsp;&nbsp; :bookmark:LIB :bookmark:OpenBLAS
 - 2026-11-30 18:40&nbsp;&nbsp; [MPI + OpenMP 混合](/0162_PARA_OpenMPI_Hybrid)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMPI :bookmark:Hybrid
 - 2026-11-30 18:40&nbsp;&nbsp; [点对点通信](/0161_PARA_OpenMPI_PointToPoint)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMPI :bookmark:PointToPoint
 - 2026-11-30 18:40&nbsp;&nbsp; [负载均衡](/0160_PARA_Sync_LoadBalance)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LoadBalance
@@ -166,6 +174,14 @@
 
 #### **Updated**
 
+- 2026-11-30 18:44&nbsp;&nbsp; [oneCCL](/0170_LIB_OneAPI_oneCCL)&nbsp;&nbsp; :bookmark:LIB :bookmark:OneAPI :bookmark:oneCCL
+- 2026-11-30 18:43&nbsp;&nbsp; [xsimd](/0169_LIB_xsimd)&nbsp;&nbsp; :bookmark:LIB :bookmark:xsimd
+- 2026-11-30 18:43&nbsp;&nbsp; [std::simd](/0168_LIB_stdsimd)&nbsp;&nbsp; :bookmark:LIB :bookmark:stdsimd
+- 2026-11-30 18:43&nbsp;&nbsp; [C++17 并行 STL](/0167_LIB_ParallelSTL)&nbsp;&nbsp; :bookmark:LIB :bookmark:ParallelSTL
+- 2026-11-30 18:43&nbsp;&nbsp; [oneTBB](/0166_LIB_OneAPI_oneTBB)&nbsp;&nbsp; :bookmark:LIB :bookmark:OneAPI :bookmark:oneTBB
+- 2026-11-30 18:43&nbsp;&nbsp; [OpenCV 优化](/0165_LIB_OpenCV)&nbsp;&nbsp; :bookmark:LIB :bookmark:OpenCV
+- 2026-11-30 18:43&nbsp;&nbsp; [Eigen](/0164_LIB_Eigen)&nbsp;&nbsp; :bookmark:LIB :bookmark:Eigen
+- 2026-11-30 18:43&nbsp;&nbsp; [OpenBLAS](/0163_LIB_OpenBLAS)&nbsp;&nbsp; :bookmark:LIB :bookmark:OpenBLAS
 - 2026-11-30 18:40&nbsp;&nbsp; [MPI + OpenMP 混合](/0162_PARA_OpenMPI_Hybrid)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMPI :bookmark:Hybrid
 - 2026-11-30 18:40&nbsp;&nbsp; [点对点通信](/0161_PARA_OpenMPI_PointToPoint)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMPI :bookmark:PointToPoint
 - 2026-11-30 18:40&nbsp;&nbsp; [负载均衡](/0160_PARA_Sync_LoadBalance)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LoadBalance

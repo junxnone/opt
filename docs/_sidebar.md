@@ -167,10 +167,18 @@
     - [Intel OneAPI oneDPL](/0043_LIB_OneAPI_oneDPL)
     - [Level Zero](/0042_LIB_OneAPI_LevelZero)
     - [OneAPI iGPU](/0040_LIB_OneAPI_iGPU)
+    - [oneCCL](/0170_LIB_OneAPI_oneCCL)
+    - [oneTBB](/0166_LIB_OneAPI_oneTBB)
   - [Highway](/0045_LIB_Highway)
+  - [Eigen](/0164_LIB_Eigen)
+  - [OpenBLAS](/0163_LIB_OpenBLAS)
+  - [OpenCV 优化](/0165_LIB_OpenCV)
+  - [C++17 并行 STL](/0167_LIB_ParallelSTL)
+  - [std::simd](/0168_LIB_stdsimd)
+  - [xsimd](/0169_LIB_xsimd)
 - 论文 Papers
   - [KernelFoundry](/0076_papers_KernelFoundry)
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1840391130</sub></kbd>
+<kbd><sub>@1844341130</sub></kbd>

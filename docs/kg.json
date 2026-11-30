@@ -397,6 +397,60 @@
       "childLinks": []
     },
     {
+      "id": "opt LIB OpenBLAS",
+      "group": 2,
+      "title": "OpenBLAS",
+      "url": "https://junxnone.github.io/opt/#/0163_LIB_OpenBLAS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt LIB Eigen",
+      "group": 2,
+      "title": "Eigen",
+      "url": "https://junxnone.github.io/opt/#/0164_LIB_Eigen",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt LIB OpenCV",
+      "group": 2,
+      "title": "OpenCV 优化",
+      "url": "https://junxnone.github.io/opt/#/0165_LIB_OpenCV",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt LIB ParallelSTL",
+      "group": 2,
+      "title": "C++17 并行 STL",
+      "url": "https://junxnone.github.io/opt/#/0167_LIB_ParallelSTL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt LIB stdsimd",
+      "group": 2,
+      "title": "std::simd",
+      "url": "https://junxnone.github.io/opt/#/0168_LIB_stdsimd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt LIB xsimd",
+      "group": 2,
+      "title": "xsimd",
+      "url": "https://junxnone.github.io/opt/#/0169_LIB_xsimd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "opt Tools Vtune CommandLine",
       "group": 3,
       "title": "Vtune CommandLine Mode",
@@ -1324,6 +1378,24 @@
       "childLinks": []
     },
     {
+      "id": "opt LIB OneAPI oneTBB",
+      "group": 3,
+      "title": "oneTBB",
+      "url": "https://junxnone.github.io/opt/#/0166_LIB_OneAPI_oneTBB",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt LIB OneAPI oneCCL",
+      "group": 3,
+      "title": "oneCCL",
+      "url": "https://junxnone.github.io/opt/#/0170_LIB_OneAPI_oneCCL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "opt Tools Vtune AT PS",
       "group": 4,
       "title": "Vtune Performance Snapshot",
@@ -1669,6 +1741,48 @@
     {
       "source": "opt LIB",
       "target": "opt LIB Highway",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt LIB",
+      "target": "opt LIB OpenBLAS",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt LIB",
+      "target": "opt LIB Eigen",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt LIB",
+      "target": "opt LIB OpenCV",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt LIB",
+      "target": "opt LIB ParallelSTL",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt LIB",
+      "target": "opt LIB stdsimd",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt LIB",
+      "target": "opt LIB xsimd",
       "value": 2,
       "visible": true,
       "expand": true
@@ -2138,6 +2252,20 @@
     {
       "source": "opt LIB OneAPI",
       "target": "opt LIB OneAPI oneDPL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt LIB OneAPI",
+      "target": "opt LIB OneAPI oneTBB",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt LIB OneAPI",
+      "target": "opt LIB OneAPI oneCCL",
       "value": 3,
       "visible": true,
       "expand": true
